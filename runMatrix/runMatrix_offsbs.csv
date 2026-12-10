@@ -1,0 +1,64 @@
+runId,series,variant,waterDepth,submergence,currentSpeed,currentDirection,waveHeight,wavePeriod,waveDirection,simulationDuration,baseFile,derivedFrom,oldId
+offsbs_001,main,,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,peterExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offsbs_002,main,,35.0,5mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,peterExtraRun_11_5mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+offsbs_003,main,,35.0,5mbsl,0.5,0.0,7.0,12.0,90.0,900.0,base.yml,,peterExtraRun_12_5mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+offsbs_004,main,,35.0,5mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,peterExtraRun_13_5mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+offsbs_005,main,,35.0,5mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,peterExtraRun_14_5mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offsbs_006,main,,35.0,5mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,peterExtraRun_15_5mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+offsbs_007,main,,35.0,5mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,peterExtraRun_16_5mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+offsbs_008,main,,35.0,5mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,peterExtraRun_17_5mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+offsbs_009,main,,35.0,5mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,peterExtraRun_18_5mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offsbs_010,main,,35.0,10mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,peterExtraRun_1_10mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offsbs_011,main,,35.0,10mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,peterExtraRun_2_10mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+offsbs_012,main,,35.0,10mbsl,0.5,0.0,7.0,12.0,90.0,600.0,base.yml,,peterExtraRun_3_10mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+offsbs_013,main,,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,peterExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+offsbs_014,main,,35.0,10mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,peterExtraRun_5_10mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offsbs_015,main,,35.0,10mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,peterExtraRun_6_10mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+offsbs_016,main,,35.0,10mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,peterExtraRun_7_10mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+offsbs_017,main,,35.0,10mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,peterExtraRun_8_10mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+offsbs_018,main,,35.0,10mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,peterExtraRun_9_10mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offsbs_019,main,,50.0,5mbsl,0.0,0.0,7.0,12.0,0.0,300.0,base.yml,,peterReRun_4_5mbsl_0.0cms0.0deg_7.0m12.0s_0.0deg
+offsbs_020,main,,50.0,5mbsl,0.0,0.0,7.0,12.0,45.0,300.0,base.yml,,peterReRun_5_5mbsl_0.0cms0.0deg_7.0m12.0s_45.0deg
+offsbs_021,main,,50.0,5mbsl,0.0,0.0,7.0,12.0,90.0,300.0,base.yml,,peterReRun_6_5mbsl_0.0cms0.0deg_7.0m12.0s_90.0deg
+offsbs_022,main,,50.0,5mbsl,0.5,0.0,0.0,12.0,0.0,300.0,base.yml,,peterReRun_1_5mbsl_50.0cms0.0deg_0.0m12.0s_0.0deg
+offsbs_023,main,,50.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,peterReRun_13_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offsbs_024,main,,50.0,5mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,peterReRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+offsbs_025,main,,50.0,5mbsl,0.5,0.0,7.0,12.0,90.0,600.0,base.yml,,peterReRun_7_5mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+offsbs_026,main,,50.0,5mbsl,0.5,45.0,0.0,12.0,0.0,300.0,base.yml,,peterReRun_2_5mbsl_50.0cms45.0deg_0.0m12.0s_0.0deg
+offsbs_027,main,,50.0,5mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,peterReRun_14_5mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+offsbs_028,main,,50.0,5mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,peterReRun_11_5mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offsbs_029,main,,50.0,5mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,peterReRun_8_5mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+offsbs_030,main,,50.0,5mbsl,0.5,90.0,0.0,12.0,0.0,300.0,base.yml,,peterReRun_3_5mbsl_50.0cms90.0deg_0.0m12.0s_0.0deg
+offsbs_031,main,,50.0,5mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,peterReRun_15_5mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+offsbs_032,main,,50.0,5mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,peterReRun_12_5mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+offsbs_033,main,,50.0,5mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,peterReRun_9_5mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offsbs_034,main,,50.0,10mbsl,0.0,0.0,7.0,12.0,0.0,300.0,base.yml,,peterReRun_19_10mbsl_0.0cms0.0deg_7.0m12.0s_0.0deg
+offsbs_035,main,,50.0,10mbsl,0.0,0.0,7.0,12.0,45.0,300.0,base.yml,,peterReRun_20_10mbsl_0.0cms0.0deg_7.0m12.0s_45.0deg
+offsbs_036,main,,50.0,10mbsl,0.0,0.0,7.0,12.0,90.0,300.0,base.yml,,peterReRun_21_10mbsl_0.0cms0.0deg_7.0m12.0s_90.0deg
+offsbs_037,main,,50.0,10mbsl,0.5,0.0,0.0,12.0,0.0,300.0,base.yml,,peterReRun_16_10mbsl_50.0cms0.0deg_0.0m12.0s_0.0deg
+offsbs_038,main,,50.0,10mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,peterReRun_28_10mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offsbs_039,main,,50.0,10mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,peterReRun_25_10mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+offsbs_040,main,,50.0,10mbsl,0.5,0.0,7.0,12.0,90.0,900.0,base.yml,,peterReRun_22_10mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+offsbs_041,main,,50.0,10mbsl,0.5,45.0,0.0,12.0,0.0,300.0,base.yml,,peterReRun_17_10mbsl_50.0cms45.0deg_0.0m12.0s_0.0deg
+offsbs_042,main,,50.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,peterReRun_29_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+offsbs_043,main,,50.0,10mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,peterReRun_26_10mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offsbs_044,main,,50.0,10mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,peterReRun_23_10mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+offsbs_045,main,,50.0,10mbsl,0.5,90.0,0.0,12.0,0.0,300.0,base.yml,,peterReRun_18_10mbsl_50.0cms90.0deg_0.0m12.0s_0.0deg
+offsbs_046,main,,50.0,10mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,peterReRun_30_10mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+offsbs_047,main,,50.0,10mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,peterReRun_27_10mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+offsbs_048,main,,50.0,10mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,peterReRun_24_10mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offsbs_701,dropper,dropper diameter +1 SD,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,offsbs_001,peterExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg_dropperDhigh
+offsbs_702,dropper,dropper diameter -1 SD,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,offsbs_001,peterExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg_dropperDlow
+offsbs_703,dropper,dropper weight maximum,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,offsbs_001,peterExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg_dropperWmax
+offsbs_704,dropper,dropper weight minimum,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,offsbs_001,peterExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg_dropperWmin
+offsbs_401,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,45.0,300.0,base.yml,,peterOpp135_1_5mbsl_50.0cms135.0deg_7.0m12.0s_45.0deg
+offsbs_402,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,90.0,300.0,base.yml,,peterOpp135_2_5mbsl_50.0cms135.0deg_7.0m12.0s_90.0deg
+offsbs_601,scope,scope 4:1,35.0,10mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,offsbs_010,peterExtraRun_1_10mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offsbs_602,scope,scope 5:1,35.0,10mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,offsbs_010,peterExtraRun_1_10mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offsbs_603,scope,scope 4:1,35.0,10mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,offsbs_014,peterExtraRun_5_10mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offsbs_604,scope,scope 5:1,35.0,10mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,offsbs_014,peterExtraRun_5_10mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offsbs_605,scope,scope 4:1,35.0,10mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,offsbs_018,peterExtraRun_9_10mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offsbs_606,scope,scope 5:1,35.0,10mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,offsbs_018,peterExtraRun_9_10mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offsbs_301,segmentLength,all rope segments halved,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,offsbs_001,peterExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg_segAll0.5
+offsbs_302,segmentLength,dropper segments halved,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,offsbs_001,peterExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg_segDroppers0.5
+offsbs_201,timestep,maxTimeStep 0.1. s,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,offsbs_001,peterExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg_dtmax0.1

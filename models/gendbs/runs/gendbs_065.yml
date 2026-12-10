@@ -1,0 +1,38 @@
+%YAML 1.1
+---
+BaseFile: ../base.yml
+Environment:
+  WaterDepth: 35
+  WaveTrains:
+    - Name: Wave1
+      WaveType: Dean stream
+      WaveDirection: 0
+      WaveHeight: 0
+      WavePeriod: 7.5
+      WaveOrigin: [0, 0]
+      WaveTimeOrigin: 0
+      WaveStreamFunctionOrder: 5
+  RefCurrentSpeed: 0.5
+  RefCurrentDirection: 90
+Lines:
+  warpAnchor2Bridle1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 100.35264386658021, 33.870916849337505, -3.9098082619446766, 83.0114064748214, 107.686541755582, -18.255047244163, ~]
+      - [Anchored, 0, 0, 0, 72.20729933277251, 61.39624226300439, -81.26524787708911, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 105.6797181, 0.25]
+  warpAnchor2Bridle2:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 199.347356133422, 33.870916849343295, -3.909808261942756, 83.3164886581129, 84.8807366419654, -15.523179287131201, ~]
+      - [Anchored, 299.7, 0, 0, 72.20729933277251, 61.39624226300439, -81.26524787708911, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 105.6797181, 0.25]
+  NBB1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 104.9589070036642, 35.85801653337346, -2.8824249922721905, 179.504340541646, 81.9819660271684, -179.930871100824, ~]
+      - [Free, 194.74109299633636, 35.85801653337691, -2.8824249922731706, 358.42860859385996, 15.577966512569693, 1.51369716682872, ~]
+  SBB1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 104.98310250497497, 34.88664774768382, -2.019349326438137, 179.504340541646, 81.9819660271684, -179.930871100824, ~]
+      - [Free, 194.71689749502943, 34.8866477476929, -2.0193493264326627, 351.30578661477597, 2.792456142110115, 8.684049031751101, ~]
+...

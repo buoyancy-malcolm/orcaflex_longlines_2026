@@ -1,0 +1,36 @@
+%YAML 1.1
+---
+BaseFile: ../base.yml
+Environment:
+  WaterDepth: 35
+  WaveTrains:
+    - Name: Wave1
+      WaveType: Dean stream
+      WaveDirection: 45
+      WaveHeight: 7
+      WavePeriod: 12
+      WaveOrigin: [0, 0]
+      WaveTimeOrigin: 0
+      WaveStreamFunctionOrder: 5
+  RefCurrentSpeed: 0.5
+  RefCurrentDirection: 45
+Lines:
+  warpAnchor2Bridle1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 87.0094930429196, 12.886991008554622, -5.943408800167372, 83.0114064748214, 107.686541755582, -18.255047244163, ~]
+      - [Anchored, 0, -10, 0, 72.20729933277251, 61.39624226300439, -81.26524787708911, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 89.86832981, 0.25]
+  warpAnchor2Bridle2:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 184.95638522903798, 18.694858024493005, -2.5278927143122436, 83.3164886581129, 84.8807366419654, -15.523179287131201, ~]
+      - [Anchored, 269.7, 0, 0, 72.20729933277251, 61.39624226300439, -81.26524787708911, ~]
+  NBB1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 91.63427945245095, 14.665779117681172, -4.600169176186196, 179.504340541646, 81.9819660271684, -179.930871100824, ~]
+      - [Free, 180.4375353097935, 20.268261695670212, -0.8175995852247954, 358.42860859385996, 15.577966512569693, 1.51369716682872, ~]
+  SBB1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 91.7673658857556, 13.541452234519992, -4.145749532344872, 179.504340541646, 81.9819660271684, -179.930871100824, ~]
+      - [Free, 180.23050563905687, 19.069699359528265, -0.7168500167714923, 351.30578661477597, 2.792456142110115, 8.684049031751101, ~]
+...

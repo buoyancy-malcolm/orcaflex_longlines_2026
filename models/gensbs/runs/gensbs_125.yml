@@ -1,0 +1,199 @@
+%YAML 1.1
+---
+BaseFile: ../base_5mbsl_10mbsl.yml
+Environment:
+  WaterDepth: 50
+  WaveTrains:
+    - Name: Wave1
+      WaveType: Dean stream
+      WaveDirection: 45
+      WaveHeight: 7
+      WavePeriod: 12
+      WaveOrigin: [0, 0]
+      WaveTimeOrigin: 0
+      WaveStreamFunctionOrder: 5
+  RefCurrentDirection: 90
+3DBuoys:
+  3D buoy1:
+    InitialPosition: [133.82729603875575, 52.209002750621444, -9.407311789561442]
+  3D buoy2:
+    InitialPosition: [143.45065109079044, 55.74618879398004, -7.288424889855316]
+  3D buoy3:
+    InitialPosition: [152.88777840384626, 58.94739358157181, -5.4876267838920745]
+  3D buoy4:
+    InitialPosition: [162.75910186604202, 62.015579301870474, -3.8930727490998724]
+  3D buoy5:
+    InitialPosition: [172.41817308181103, 64.74387464197957, -2.6159896259910345]
+  3D buoy6:
+    InitialPosition: [182.4976312049742, 67.30515687570661, -1.5787907036019224]
+  3D buoy7:
+    InitialPosition: [192.66369821261125, 69.5959216546292, -0.8253184499854296]
+  3D buoy8:
+    InitialPosition: [202.57219616715096, 71.54829883389321, -0.3819297392161527]
+  3D buoy9:
+    InitialPosition: [212.86844340721416, 73.29049542920626, -0.19176156686499488]
+  3D buoy10:
+    InitialPosition: [222.8749156720519, 74.70044333547463, -0.11342610552593083]
+  3D buoy11:
+    InitialPosition: [233.25009124724068, 75.86949270121661, -0.08068915642862272]
+  3D buoy12:
+    InitialPosition: [243.65315025281137, 76.74408675419055, -0.06418172107093441]
+  3D buoy13:
+    InitialPosition: [253.73963647665815, 77.30938485062345, -0.05779088671256897]
+  3D buoy14:
+    InitialPosition: [264.1741224181204, 77.60157572521663, -0.05530300365216225]
+  3D buoy15:
+    InitialPosition: [274.2758775824752, 77.60157572531973, -0.05530300365216735]
+  3D buoy16:
+    InitialPosition: [284.71036352394316, 77.30938485093934, -0.05779088671258026]
+  3D buoy17:
+    InitialPosition: [294.79684974780105, 76.7440867547119, -0.06418172107099736]
+  3D buoy18:
+    InitialPosition: [305.1999087533888, 75.86949270194906, -0.08068915642864181]
+  3D buoy19:
+    InitialPosition: [315.5750843286002, 74.7004433364164, -0.11342610552592938]
+  3D buoy20:
+    InitialPosition: [325.5815565934651, 73.29049543034847, -0.19176156686508045]
+  3D buoy21:
+    InitialPosition: [335.8778038335615, 71.54829883523996, -0.38192973921675555]
+  3D buoy22:
+    InitialPosition: [345.7863017881381, 69.59592165617082, -0.8253184499880498]
+  3D buoy23:
+    InitialPosition: [355.95236879581773, 67.305156877446, -1.5787907036080335]
+  3D buoy24:
+    InitialPosition: [366.03182691902765, 64.74387464391256, -2.6159896260022593]
+  3D buoy25:
+    InitialPosition: [375.6908981348455, 62.015579303986556, -3.893072749117804]
+  3D buoy26:
+    InitialPosition: [385.56222159703776, 58.94739358367024, -5.487626783870743]
+  3D buoy27:
+    InitialPosition: [394.99934891004665, 55.74618879595125, -7.288424889831128]
+  3D buoy28:
+    InitialPosition: [404.6227039620288, 52.209002752460655, -9.407311789535866]
+Lines:
+  warpAnchor2Bridle1:
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 142.3024947, 0.25]
+  warpAnchor2Bridle2:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 0, 315.3324348162096, 82.67683658307173, -97.88526026509794, ~, End B]
+      - [Anchored, 538.45, 0, 0, 72.20729933277251, 61.39624226300439, -81.26524787708911, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 142.3024947, 0.25]
+  NBB1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 133.82729603875575, 52.133653427469056, -14.430665511170002, 179.504340541646, 81.9819660271684, -179.930871100824, ~]
+      - [Free, 404.6227039620288, 52.13365342930826, -14.430665511144426, 358.42860859385996, 15.577966512569693, 1.51369716682872, ~]
+  strop_1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 0, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy1, 0, 0, 0, 0, 0, 0, ~]
+  strop_2:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 9.942592593, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy2, 0, 0, 0, 0, 0, 0, ~]
+  strop_3:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 19.88518519, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy3, 0, 0, 0, 0, 0, 0, ~]
+  strop_4:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 29.82777778, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy4, 0, 0, 0, 0, 0, 0, ~]
+  strop_5:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 39.77037037, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy5, 0, 0, 0, 0, 0, 0, ~]
+  strop_6:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 49.71296296, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy6, 0, 0, 0, 0, 0, 0, ~]
+  strop_7:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 59.65555556, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy7, 0, 0, 0, 0, 0, 0, ~]
+  strop_8:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 69.59814815, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy8, 0, 0, 0, 0, 0, 0, ~]
+  strop_9:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 79.54074074, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy9, 0, 0, 0, 0, 0, 0, ~]
+  strop_10:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 89.48333333, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy10, 0, 0, 0, 0, 0, 0, ~]
+  strop_11:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 99.42592593, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy11, 0, 0, 0, 0, 0, 0, ~]
+  strop_12:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 109.3685185, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy12, 0, 0, 0, 0, 0, 0, ~]
+  strop_13:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 119.3111111, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy13, 0, 0, 0, 0, 0, 0, ~]
+  strop_14:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 129.2537037, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy14, 0, 0, 0, 0, 0, 0, ~]
+  strop_15:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 139.1962963, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy15, 0, 0, 0, 0, 0, 0, ~]
+  strop_16:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 149.1388889, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy16, 0, 0, 0, 0, 0, 0, ~]
+  strop_17:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 159.0814815, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy17, 0, 0, 0, 0, 0, 0, ~]
+  strop_18:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 169.0240741, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy18, 0, 0, 0, 0, 0, 0, ~]
+  strop_19:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 178.9666667, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy19, 0, 0, 0, 0, 0, 0, ~]
+  strop_20:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 188.9092593, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy20, 0, 0, 0, 0, 0, 0, ~]
+  strop_21:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 198.8518519, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy21, 0, 0, 0, 0, 0, 0, ~]
+  strop_22:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 208.7944444, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy22, 0, 0, 0, 0, 0, 0, ~]
+  strop_23:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 218.737037, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy23, 0, 0, 0, 0, 0, 0, ~]
+  strop_24:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 228.6796296, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy24, 0, 0, 0, 0, 0, 0, ~]
+  strop_25:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 238.6222222, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy25, 0, 0, 0, 0, 0, 0, ~]
+  strop_26:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 248.5648148, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy26, 0, 0, 0, 0, 0, 0, ~]
+  strop_27:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 258.5074074, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy27, 0, 0, 0, 0, 0, 0, ~]
+  strop_28:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 268.45, 191.92108800421101, 93.32001167249385, -179.99999999985087, ~, End A]
+      - [3D buoy28, 0, 0, 0, 0, 0, 0, ~]
+...

@@ -1,0 +1,31 @@
+%YAML 1.1
+---
+BaseFile: ../base.yml
+Environment:
+  WaterDepth: 50
+  WaveTrains:
+    - Name: Wave1
+      WaveType: Dean stream
+      WaveDirection: 45
+      WaveHeight: 7
+      WavePeriod: 12
+      WaveOrigin: [0, 0]
+      WaveTimeOrigin: 0
+      WaveStreamFunctionOrder: 5
+  RefCurrentSpeed: 0.5
+  RefCurrentDirection: 90
+Lines:
+  warpAnchor2Bridle1:
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 158.11, 0.25]
+  warpAnchor2Bridle2:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [NBB1, 0, 0, 0, 315.3324348162096, 82.67683658307173, -97.88526026509794, ~, End B]
+      - [Anchored, 568.45, 0, 0, 72.20729933277251, 61.39624226300439, -81.26524787708911, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 158.11, 0.25]
+  NBB1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 148.77762109595247, 57.26536316225087, -9.790020173533922, 179.504340541646, 81.9819660271684, -179.930871100824, ~]
+      - [Free, 419.67237890482494, 57.2653631625204, -9.790020173012312, 358.42860859385996, 15.577966512569693, 1.51369716682872, ~]
+...

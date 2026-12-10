@@ -1,0 +1,989 @@
+%YAML 1.1
+---
+BaseFile: ../base.yml
+Environment:
+  WaveTrains:
+    - Name: Wave1
+      WaveType: Dean stream
+      WaveDirection: 0
+      WaveHeight: 7
+      WavePeriod: 12
+      WaveOrigin: [0, 0]
+      WaveTimeOrigin: 0
+      WaveStreamFunctionOrder: 5
+  RefCurrentSpeed: 0.5
+3DBuoys:
+  buoy300_1:
+    InitialPosition: [94.62406334546404, -10.000000000055818, -6.151543150076399]
+  buoy300_2:
+    InitialPosition: [108.08941111133561, -10.000000000064004, -3.7438322864466356]
+  buoy300_3:
+    InitialPosition: [121.9498386502227, -10.000000000072895, -1.8510248546078358]
+  buoy300_4:
+    InitialPosition: [135.53180051832553, -10.000000000082112, -0.6374247293568919]
+  buoy300_5:
+    InitialPosition: [149.1484427264429, -10.000000000091905, -0.16206347271110602]
+  buoy300_6:
+    InitialPosition: [162.75523862852543, -10.000000000102316, -0.024103191807712972]
+  buoy300_7:
+    InitialPosition: [176.67042880684494, -10.000000000113703, 0.017542257774734643]
+  buoy300_8:
+    InitialPosition: [190.23382100625608, -10.000000000125624, 0.03175651577498507]
+  buoy300_9:
+    InitialPosition: [203.77747806283426, -10.000000000138467, 0.03137416499860372]
+  buoy300_10:
+    InitialPosition: [217.63211034732376, -10.000000000152745, 0.03236625862444767]
+  buoy300_11:
+    InitialPosition: [231.13836313711673, -10.000000000167985, 0.03594202387870726]
+  buoy300_12:
+    InitialPosition: [244.6246288390729, -10.000000000184778, 0.03209240844596751]
+  buoy300_13:
+    InitialPosition: [258.4191638066355, -10.00000000020397, 0.03190489605633164]
+  buoy300_14:
+    InitialPosition: [271.8651002600085, -10.000000000225157, 0.035903594863357376]
+  buoy300_15:
+    InitialPosition: [285.2876396810568, -10.000000000249505, 0.03138573777137099]
+  buoy300_16:
+    InitialPosition: [299.0106735012701, -10.000000000278893, 0.03136704623655821]
+  buoy300_17:
+    InitialPosition: [312.3780063555307, -10.000000000313829, 0.035656501300367724]
+  buoy300_18:
+    InitialPosition: [325.7033059840736, -10.000000000358382, 0.03313724873687207]
+  buoy300_19:
+    InitialPosition: [338.9530373570155, -10.000000000597359, 0.022155953843038766]
+  buoy300_20:
+    InitialPosition: [352.28717566960165, -10.000000000594719, 0.019336456320606946]
+  buoy300_21:
+    InitialPosition: [364.2667250453458, -10.0000000005879, 0.35536328780575954]
+Lines:
+  NBB1:
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 268.45, 0.1625]
+    StaticsStep1: Catenary
+  warpAnchor2BB1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 94.55078457996748, -10.000000000055818, -11.174927381105366, 0, 0, 0, ~]
+      - [Anchored, 0, -10, 0.0176, 0, 0, 0, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 94.86832981, 0.25]
+    StaticsStep1: Catenary
+  warpAnchor2BB2:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 363.2980125978664, -10.0000000005879, -4.532300246595724, 0, 0, 0, ~]
+      - [Anchored, 448.45, -10, 0.0176, 0, 0, 0, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 94.86832981, 0.25]
+    StaticsStep1: Catenary
+  mL1_1:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_2:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_3:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_4:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_5:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_6:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_7:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_8:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_9:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_10:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_11:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_12:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_13:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_14:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_15:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_16:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_17:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_18:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_19:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_20:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_21:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_22:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_23:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_24:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_25:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_26:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_27:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_28:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_29:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_30:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_31:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_32:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_33:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_34:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_35:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_36:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_37:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_38:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_39:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_40:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_41:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_42:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_43:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_44:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_45:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_46:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_47:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_48:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_49:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_50:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_51:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_52:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_53:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_54:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_55:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_56:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_57:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_58:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_59:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_60:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_61:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_62:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_63:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_64:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_65:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_66:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_67:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_68:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_69:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_70:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_71:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_72:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_73:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_74:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_75:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_76:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_77:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_78:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_79:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_80:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_81:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_82:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_83:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_84:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_85:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_86:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_87:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_88:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_89:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_90:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_91:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_92:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_93:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_94:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_95:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_96:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_97:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_98:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_99:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_100:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_101:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_102:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_103:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_104:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_105:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_106:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_107:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_108:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_109:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_110:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_111:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_112:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_113:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_114:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_115:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_116:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_117:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_118:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_119:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_120:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_121:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_122:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_123:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_124:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_125:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_126:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_127:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_128:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_129:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_130:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_131:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_132:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_133:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_134:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_135:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_136:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_137:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  mL1_138:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+    StaticsStep1: Catenary
+  strop024_1:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_2:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_3:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_4:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_5:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_6:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_7:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_8:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_9:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_10:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_11:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_12:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_13:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_14:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_15:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_16:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_17:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_18:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_19:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_20:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+  strop024_21:
+    LineType, Length, TargetSegmentLength:
+      - [strops024mm, 5, 0.1]
+    StaticsStep1: Catenary
+...

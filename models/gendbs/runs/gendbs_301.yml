@@ -1,0 +1,743 @@
+%YAML 1.1
+---
+BaseFile: ../base.yml
+Environment:
+  WaveTrains:
+    - Name: Wave1
+      WaveType: Dean stream
+      WaveDirection: 45
+      WaveHeight: 7
+      WavePeriod: 12
+      WaveOrigin: [0, 0]
+      WaveTimeOrigin: 0
+      WaveStreamFunctionOrder: 5
+  RefCurrentSpeed: 0.5
+  RefCurrentDirection: 45
+Lines:
+  warpAnchor2Bridle1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 71.86514506678387, 19.57282925350593, -3.851220687537663, 83.0114064748214, 107.686541755582, -18.255047244163, ~]
+      - [Anchored, 0, 0, 0, 72.20729933277251, 61.39624226300439, -81.26524787708911, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 74.0569415, 0.125]
+  warpAnchor2Bridle2:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 170.92951180750205, 22.58545204125446, -2.1213954492212785, 83.3164886581129, 84.8807366419654, -15.523179287131201, ~]
+      - [Anchored, 239.7, 0, 0, 72.20729933277251, 61.39624226300439, -81.26524787708911, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 74.0569415, 0.125]
+  NBB1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 76.57480108843606, 21.319271072810427, -2.8398240337729383, 179.504340541646, 81.9819660271684, -179.930871100824, ~]
+      - [Free, 166.44723458951796, 24.567415414482557, -0.8112117548930934, 358.42860859385996, 15.577966512569693, 1.51369716682872, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 89.7, 0.1625]
+  SBB1:
+    Connection, ConnectionX, ConnectionY, ConnectionZ, ConnectionAzimuth, ConnectionDeclination, ConnectionGamma, ConnectionReleaseStage, ConnectionzRelativeTo:
+      - [Free, 76.5776599500644, 20.30422525271051, -2.028219538564414, 179.504340541646, 81.9819660271684, -179.930871100824, ~]
+      - [Free, 166.26272862407356, 23.367183763312127, -0.34760092743365045, 351.30578661477597, 2.792456142110115, 8.684049031751101, ~]
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 89.7, 0.1625]
+  warpBridleW1:
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 5, 0.5]
+  warpBridleE1:
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 5, 0.5]
+  warpBridleW2:
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 5, 0.5]
+  warpBridleE2:
+    LineType, Length, TargetSegmentLength:
+      - [polyethWarp, 5, 0.5]
+  mL1_1:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_2:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_3:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_4:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_5:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_6:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_7:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_8:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_9:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_10:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_11:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_12:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_13:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_14:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_15:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_16:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_17:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_18:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_19:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_20:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_21:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_22:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_23:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_24:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_25:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_26:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_27:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_28:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_29:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_30:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_31:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_32:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_33:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_34:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_35:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_36:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_37:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_38:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_39:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_40:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_41:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_42:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_43:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_44:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_45:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_46:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_47:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_48:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_49:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_50:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_51:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_52:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_53:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_54:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_55:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_56:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_57:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_58:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_59:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_60:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_61:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_62:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_63:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_64:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_65:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_66:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_67:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_68:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_69:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_70:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_71:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_72:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_73:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_74:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_75:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_76:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_77:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_78:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_79:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_80:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_81:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_82:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_83:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_84:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_85:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_86:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_87:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_88:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_89:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_90:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_91:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_92:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_93:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_94:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_95:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_96:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_97:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_98:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_99:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_100:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_101:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_102:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_103:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_104:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_105:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_106:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_107:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_108:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_109:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_110:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_111:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_112:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_113:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_114:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_115:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_116:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_117:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_118:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_119:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_120:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_121:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_122:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_123:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_124:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_125:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_126:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_127:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_128:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_129:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_130:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_131:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_132:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_133:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_134:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_135:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_136:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_137:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+  mL1_138:
+    LineType, Length, TargetSegmentLength:
+      - [growRopeMature3, 8, 0.5]
+      - [growRopeMature3, 4, 0.25]
+      - [growRopeMature3, 8, 0.5]
+...

@@ -1,0 +1,6 @@
+_buildNotes/
+*.sim
+*.dat
+*.mat
+__pycache__/
+output/

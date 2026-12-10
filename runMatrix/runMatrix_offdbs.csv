@@ -1,0 +1,58 @@
+runId,series,variant,waterDepth,submergence,currentSpeed,currentDirection,waveHeight,wavePeriod,waveDirection,simulationDuration,baseFile,derivedFrom,oldId
+offdbs_001,main,,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,cartoidExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offdbs_002,main,,35.0,5mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,cartoidExtraRun_11_5mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+offdbs_003,main,,35.0,5mbsl,0.5,0.0,7.0,12.0,90.0,300.0,base.yml,,cartoidExtraRun_12_5mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+offdbs_004,main,,35.0,5mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,cartoidExtraRun_13_5mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+offdbs_005,main,,35.0,5mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,cartoidExtraRun_14_5mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offdbs_006,main,,35.0,5mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,cartoidExtraRun_15_5mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+offdbs_007,main,,35.0,5mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,cartoidExtraRun_16_5mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+offdbs_008,main,,35.0,5mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,cartoidExtraRun_17_5mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+offdbs_009,main,,35.0,5mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,cartoidExtraRun_18_5mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offdbs_010,main,,35.0,10mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,cartoidExtraRun_1_10mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offdbs_011,main,,35.0,10mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,cartoidExtraRun_2_10mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+offdbs_012,main,,35.0,10mbsl,0.5,0.0,7.0,12.0,90.0,300.0,base.yml,,cartoidExtraRun_3_10mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+offdbs_013,main,,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+offdbs_014,main,,35.0,10mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,cartoidExtraRun_5_10mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offdbs_015,main,,35.0,10mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,cartoidExtraRun_6_10mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+offdbs_016,main,,35.0,10mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,cartoidExtraRun_7_10mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+offdbs_017,main,,35.0,10mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,cartoidExtraRun_8_10mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+offdbs_018,main,,35.0,10mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,cartoidExtraRun_9_10mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offdbs_019,main,,50.0,5mbsl,0.5,0.0,0.0,7.5,0.0,300.0,base.yml,,cartoidReRun_1_5mbsl_50.0cms0.0deg_0.0m7.5s_0.0deg
+offdbs_020,main,,50.0,5mbsl,0.5,0.0,0.0,12.0,0.0,300.0,base.yml,,cartoidReRun_7_5mbsl_50.0cms0.0deg_0.0m12.0s_0.0deg
+offdbs_021,main,,50.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,cartoidReRun_16_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offdbs_022,main,,50.0,5mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,cartoidReRun_13_5mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+offdbs_023,main,,50.0,5mbsl,0.5,0.0,7.0,12.0,90.0,300.0,base.yml,,cartoidReRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+offdbs_024,main,,50.0,5mbsl,0.5,45.0,0.0,7.5,0.0,300.0,base.yml,,cartoidReRun_2_5mbsl_50.0cms45.0deg_0.0m7.5s_0.0deg
+offdbs_025,main,,50.0,5mbsl,0.5,45.0,0.0,12.0,0.0,300.0,base.yml,,cartoidReRun_8_5mbsl_50.0cms45.0deg_0.0m12.0s_0.0deg
+offdbs_026,main,,50.0,5mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,cartoidReRun_17_5mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+offdbs_027,main,,50.0,5mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,cartoidReRun_14_5mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offdbs_028,main,,50.0,5mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,cartoidReRun_11_5mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+offdbs_029,main,,50.0,5mbsl,0.5,90.0,0.0,7.5,0.0,300.0,base.yml,,cartoidReRun_3_5mbsl_50.0cms90.0deg_0.0m7.5s_0.0deg
+offdbs_030,main,,50.0,5mbsl,0.5,90.0,0.0,12.0,0.0,300.0,base.yml,,cartoidReRun_9_5mbsl_50.0cms90.0deg_0.0m12.0s_0.0deg
+offdbs_031,main,,50.0,5mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,cartoidReRun_18_5mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+offdbs_032,main,,50.0,5mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,cartoidReRun_15_5mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+offdbs_033,main,,50.0,5mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,cartoidReRun_12_5mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offdbs_034,main,,50.0,10mbsl,0.5,0.0,0.0,7.5,0.0,300.0,base.yml,,cartoidReRun_4_10mbsl_50.0cms0.0deg_0.0m7.5s_0.0deg
+offdbs_035,main,,50.0,10mbsl,0.5,0.0,0.0,12.0,0.0,300.0,base.yml,,cartoidReRun_19_10mbsl_50.0cms0.0deg_0.0m12.0s_0.0deg
+offdbs_036,main,,50.0,10mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,cartoidReRun_28_10mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+offdbs_037,main,,50.0,10mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,cartoidReRun_25_10mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+offdbs_038,main,,50.0,10mbsl,0.5,0.0,7.0,12.0,90.0,300.0,base.yml,,cartoidReRun_22_10mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+offdbs_039,main,,50.0,10mbsl,0.5,45.0,0.0,7.5,0.0,300.0,base.yml,,cartoidReRun_5_10mbsl_50.0cms45.0deg_0.0m7.5s_0.0deg
+offdbs_040,main,,50.0,10mbsl,0.5,45.0,0.0,12.0,0.0,300.0,base.yml,,cartoidReRun_20_10mbsl_50.0cms45.0deg_0.0m12.0s_0.0deg
+offdbs_041,main,,50.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,cartoidReRun_29_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+offdbs_042,main,,50.0,10mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,cartoidReRun_26_10mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+offdbs_043,main,,50.0,10mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,cartoidReRun_23_10mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+offdbs_044,main,,50.0,10mbsl,0.5,90.0,0.0,7.5,0.0,300.0,base.yml,,cartoidReRun_6_10mbsl_50.0cms90.0deg_0.0m7.5s_0.0deg
+offdbs_045,main,,50.0,10mbsl,0.5,90.0,0.0,12.0,0.0,300.0,base.yml,,cartoidReRun_21_10mbsl_50.0cms90.0deg_0.0m12.0s_0.0deg
+offdbs_046,main,,50.0,10mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,cartoidReRun_30_10mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+offdbs_047,main,,50.0,10mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,cartoidReRun_27_10mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+offdbs_048,main,,50.0,10mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,cartoidReRun_24_10mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+offdbs_701,dropper,dropper diameter +1 SD,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_dropperDhigh
+offdbs_702,dropper,dropper diameter -1 SD,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_dropperDlow
+offdbs_703,dropper,dropper weight maximum,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_dropperWmax
+offdbs_704,dropper,dropper weight minimum,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_dropperWmin
+offdbs_401,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,45.0,300.0,base.yml,,cartoidOpp135_1_5mbsl_50.0cms135.0deg_7.0m12.0s_45.0deg
+offdbs_402,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,90.0,300.0,base.yml,,cartoidOpp135_2_5mbsl_50.0cms135.0deg_7.0m12.0s_90.0deg
+offdbs_301,segmentLength,all rope segments halved,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_segAll0.5
+offdbs_302,segmentLength,dropper segments halved,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_segDroppers0.5
+offdbs_201,timestep,maxTimeStep 0.1. s,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_dtmax0.1

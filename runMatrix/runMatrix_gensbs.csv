@@ -1,0 +1,199 @@
+runId,series,variant,waterDepth,submergence,currentSpeed,currentDirection,waveHeight,wavePeriod,waveDirection,simulationDuration,baseFile,derivedFrom,oldId
+gensbs_001,main,,25.0,surface,0.5,0.0,0.0,7.5,0.0,300.0,base.yml,,singleReRun_2_surface_50.0cms0.0deg_0.0m7.5s_0.0deg
+gensbs_002,main,,25.0,surface,0.5,0.0,0.0,12.0,0.0,300.0,base.yml,,singleReRun_1_surface_50.0cms0.0deg_0.0m12.0s_0.0deg
+gensbs_003,main,,25.0,surface,0.5,0.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_3_surface_50.0cms0.0deg_3.0m7.5s_0.0deg
+gensbs_004,main,,25.0,surface,0.5,0.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_4_surface_50.0cms0.0deg_3.0m7.5s_45.0deg
+gensbs_005,main,,25.0,surface,0.5,0.0,3.0,7.5,90.0,600.0,base.yml,,singleReRun_5_surface_50.0cms0.0deg_3.0m7.5s_90.0deg
+gensbs_006,main,,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_007,main,,25.0,surface,0.5,0.0,7.0,12.0,45.0,900.0,base.yml,,singleReRun_7_surface_50.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_008,main,,25.0,surface,0.5,0.0,7.0,12.0,90.0,300.0,base.yml,,singleReRun_8_surface_50.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_009,main,,25.0,surface,0.5,45.0,0.0,7.5,0.0,300.0,base.yml,,singleReRun_10_surface_50.0cms45.0deg_0.0m7.5s_0.0deg
+gensbs_010,main,,25.0,surface,0.5,45.0,0.0,12.0,0.0,300.0,base.yml,,singleReRun_9_surface_50.0cms45.0deg_0.0m12.0s_0.0deg
+gensbs_011,main,,25.0,surface,0.5,45.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_11_surface_50.0cms45.0deg_3.0m7.5s_0.0deg
+gensbs_012,main,,25.0,surface,0.5,45.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_12_surface_50.0cms45.0deg_3.0m7.5s_45.0deg
+gensbs_013,main,,25.0,surface,0.5,45.0,3.0,7.5,90.0,300.0,base.yml,,singleReRun_13_surface_50.0cms45.0deg_3.0m7.5s_90.0deg
+gensbs_014,main,,25.0,surface,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_14_surface_50.0cms45.0deg_7.0m12.0s_0.0deg
+gensbs_015,main,,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,singleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_016,main,,25.0,surface,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,singleReRun_16_surface_50.0cms45.0deg_7.0m12.0s_90.0deg
+gensbs_017,main,,25.0,surface,0.5,90.0,0.0,7.5,0.0,300.0,base.yml,,singleReRun_18_surface_50.0cms90.0deg_0.0m7.5s_0.0deg
+gensbs_018,main,,25.0,surface,0.5,90.0,0.0,12.0,0.0,300.0,base.yml,,singleReRun_17_surface_50.0cms90.0deg_0.0m12.0s_0.0deg
+gensbs_019,main,,25.0,surface,0.5,90.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_19_surface_50.0cms90.0deg_3.0m7.5s_0.0deg
+gensbs_020,main,,25.0,surface,0.5,90.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_20_surface_50.0cms90.0deg_3.0m7.5s_45.0deg
+gensbs_021,main,,25.0,surface,0.5,90.0,3.0,7.5,90.0,300.0,base.yml,,singleReRun_21_surface_50.0cms90.0deg_3.0m7.5s_90.0deg
+gensbs_022,main,,25.0,surface,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_22_surface_50.0cms90.0deg_7.0m12.0s_0.0deg
+gensbs_023,main,,25.0,surface,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,singleReRun_23_surface_50.0cms90.0deg_7.0m12.0s_45.0deg
+gensbs_024,main,,25.0,surface,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,singleReRun_24_surface_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_025,main,,35.0,surface,0.0,0.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_73_surface_0.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_026,main,,35.0,surface,0.0,0.0,7.0,12.0,45.0,600.0,base.yml,,singleReRun_74_surface_0.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_027,main,,35.0,surface,0.0,0.0,7.0,12.0,90.0,300.0,base.yml,,singleReRun_75_surface_0.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_028,main,,35.0,surface,0.0,45.0,0.5,4.0,0.0,300.0,base.yml,,singleReRun_76_surface_0.0cms45.0deg_0.5m4.0s_0.0deg
+gensbs_029,main,,35.0,surface,0.0,45.0,0.5,4.0,45.0,300.0,base.yml,,singleReRun_77_surface_0.0cms45.0deg_0.5m4.0s_45.0deg
+gensbs_030,main,,35.0,surface,0.0,45.0,0.5,4.0,90.0,300.0,base.yml,,singleReRun_78_surface_0.0cms45.0deg_0.5m4.0s_90.0deg
+gensbs_031,main,,35.0,surface,0.0,45.0,1.0,5.0,0.0,300.0,base.yml,,singleReRun_79_surface_0.0cms45.0deg_1.0m5.0s_0.0deg
+gensbs_032,main,,35.0,surface,0.0,45.0,1.0,5.0,45.0,300.0,base.yml,,singleReRun_80_surface_0.0cms45.0deg_1.0m5.0s_45.0deg
+gensbs_033,main,,35.0,surface,0.0,45.0,1.0,5.0,90.0,300.0,base.yml,,singleReRun_81_surface_0.0cms45.0deg_1.0m5.0s_90.0deg
+gensbs_034,main,,35.0,surface,0.0,45.0,2.0,6.5,0.0,300.0,base.yml,,singleReRun_82_surface_0.0cms45.0deg_2.0m6.5s_0.0deg
+gensbs_035,main,,35.0,surface,0.0,45.0,2.0,6.5,45.0,300.0,base.yml,,singleReRun_83_surface_0.0cms45.0deg_2.0m6.5s_45.0deg
+gensbs_036,main,,35.0,surface,0.0,45.0,2.0,6.5,90.0,300.0,base.yml,,singleReRun_84_surface_0.0cms45.0deg_2.0m6.5s_90.0deg
+gensbs_037,main,,35.0,surface,0.0,45.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_85_surface_0.0cms45.0deg_3.0m7.5s_0.0deg
+gensbs_038,main,,35.0,surface,0.0,45.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_86_surface_0.0cms45.0deg_3.0m7.5s_45.0deg
+gensbs_039,main,,35.0,surface,0.0,45.0,3.0,7.5,90.0,300.0,base.yml,,singleReRun_87_surface_0.0cms45.0deg_3.0m7.5s_90.0deg
+gensbs_040,main,,35.0,surface,0.0,45.0,4.0,8.5,0.0,300.0,base.yml,,singleReRun_88_surface_0.0cms45.0deg_4.0m8.5s_0.0deg
+gensbs_041,main,,35.0,surface,0.0,45.0,4.0,8.5,45.0,600.0,base.yml,,singleReRun_89_surface_0.0cms45.0deg_4.0m8.5s_45.0deg
+gensbs_042,main,,35.0,surface,0.0,45.0,4.0,8.5,90.0,300.0,base.yml,,singleReRun_90_surface_0.0cms45.0deg_4.0m8.5s_90.0deg
+gensbs_043,main,,35.0,surface,0.0,45.0,5.0,9.5,0.0,300.0,base.yml,,singleReRun_91_surface_0.0cms45.0deg_5.0m9.5s_0.0deg
+gensbs_044,main,,35.0,surface,0.0,45.0,5.0,9.5,45.0,600.0,base.yml,,singleReRun_92_surface_0.0cms45.0deg_5.0m9.5s_45.0deg
+gensbs_045,main,,35.0,surface,0.0,45.0,5.0,9.5,90.0,300.0,base.yml,,singleReRun_93_surface_0.0cms45.0deg_5.0m9.5s_90.0deg
+gensbs_046,main,,35.0,surface,0.0,45.0,6.0,10.5,0.0,300.0,base.yml,,singleReRun_94_surface_0.0cms45.0deg_6.0m10.5s_0.0deg
+gensbs_047,main,,35.0,surface,0.0,45.0,6.0,10.5,45.0,600.0,base.yml,,singleReRun_95_surface_0.0cms45.0deg_6.0m10.5s_45.0deg
+gensbs_048,main,,35.0,surface,0.0,45.0,6.0,10.5,90.0,300.0,base.yml,,singleReRun_96_surface_0.0cms45.0deg_6.0m10.5s_90.0deg
+gensbs_049,main,,35.0,surface,0.5,0.0,0.0,7.5,0.0,300.0,base.yml,,singleReRun_125_surface_50.0cms0.0deg_0.0m7.5s_0.0deg
+gensbs_050,main,,35.0,surface,0.5,0.0,0.0,12.0,0.0,300.0,base.yml,,singleReRun_124_surface_50.0cms0.0deg_0.0m12.0s_0.0deg
+gensbs_051,main,,35.0,surface,0.5,0.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_126_surface_50.0cms0.0deg_3.0m7.5s_0.0deg
+gensbs_052,main,,35.0,surface,0.5,0.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_127_surface_50.0cms0.0deg_3.0m7.5s_45.0deg
+gensbs_053,main,,35.0,surface,0.5,0.0,3.0,7.5,90.0,300.0,base.yml,,singleReRun_128_surface_50.0cms0.0deg_3.0m7.5s_90.0deg
+gensbs_054,main,,35.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_129_surface_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_055,main,,35.0,surface,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,singleReRun_130_surface_50.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_056,main,,35.0,surface,0.5,0.0,7.0,12.0,90.0,300.0,base.yml,,singleReRun_131_surface_50.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_057,main,,35.0,surface,0.5,45.0,0.0,7.5,0.0,300.0,base.yml,,singleReRun_133_surface_50.0cms45.0deg_0.0m7.5s_0.0deg
+gensbs_058,main,,35.0,surface,0.5,45.0,0.0,12.0,0.0,300.0,base.yml,,singleReRun_132_surface_50.0cms45.0deg_0.0m12.0s_0.0deg
+gensbs_059,main,,35.0,surface,0.5,45.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_134_surface_50.0cms45.0deg_3.0m7.5s_0.0deg
+gensbs_060,main,,35.0,surface,0.5,45.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_135_surface_50.0cms45.0deg_3.0m7.5s_45.0deg
+gensbs_061,main,,35.0,surface,0.5,45.0,3.0,7.5,90.0,300.0,base.yml,,singleReRun_136_surface_50.0cms45.0deg_3.0m7.5s_90.0deg
+gensbs_062,main,,35.0,surface,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_137_surface_50.0cms45.0deg_7.0m12.0s_0.0deg
+gensbs_063,main,,35.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,singleReRun_138_surface_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_064,main,,35.0,surface,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,singleReRun_139_surface_50.0cms45.0deg_7.0m12.0s_90.0deg
+gensbs_065,main,,35.0,surface,0.5,90.0,0.0,7.5,0.0,300.0,base.yml,,singleReRun_141_surface_50.0cms90.0deg_0.0m7.5s_0.0deg
+gensbs_066,main,,35.0,surface,0.5,90.0,0.0,12.0,0.0,300.0,base.yml,,singleReRun_140_surface_50.0cms90.0deg_0.0m12.0s_0.0deg
+gensbs_067,main,,35.0,surface,0.5,90.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_142_surface_50.0cms90.0deg_3.0m7.5s_0.0deg
+gensbs_068,main,,35.0,surface,0.5,90.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_143_surface_50.0cms90.0deg_3.0m7.5s_45.0deg
+gensbs_069,main,,35.0,surface,0.5,90.0,3.0,7.5,90.0,300.0,base.yml,,singleReRun_144_surface_50.0cms90.0deg_3.0m7.5s_90.0deg
+gensbs_070,main,,35.0,surface,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_145_surface_50.0cms90.0deg_7.0m12.0s_0.0deg
+gensbs_071,main,,35.0,surface,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,singleReRun_146_surface_50.0cms90.0deg_7.0m12.0s_45.0deg
+gensbs_072,main,,35.0,surface,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,singleReRun_147_surface_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_073,main,,35.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_10_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_074,main,,35.0,5mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_11_5mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_075,main,,35.0,5mbsl,0.5,0.0,7.0,12.0,90.0,600.0,base_5mbsl_10mbsl.yml,,singleExtraRun_12_5mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_076,main,,35.0,5mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_13_5mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+gensbs_077,main,,35.0,5mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_14_5mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_078,main,,35.0,5mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_15_5mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+gensbs_079,main,,35.0,5mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_16_5mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+gensbs_080,main,,35.0,5mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_17_5mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+gensbs_081,main,,35.0,5mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_18_5mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_082,main,,35.0,10mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_1_10mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_083,main,,35.0,10mbsl,0.5,0.0,7.0,12.0,45.0,1200.0,base_5mbsl_10mbsl.yml,,singleExtraRun_2_10mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_084,main,,35.0,10mbsl,0.5,0.0,7.0,12.0,90.0,600.0,base_5mbsl_10mbsl.yml,,singleExtraRun_3_10mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_085,main,,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+gensbs_086,main,,35.0,10mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_5_10mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_087,main,,35.0,10mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_6_10mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+gensbs_088,main,,35.0,10mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_7_10mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+gensbs_089,main,,35.0,10mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_8_10mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+gensbs_090,main,,35.0,10mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,singleExtraRun_9_10mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_091,main,,50.0,surface,0.5,0.0,0.0,12.0,0.0,300.0,base.yml,,singleReRun_900_surface_50.0cms0.0deg_0.0m12.0s_0.0deg
+gensbs_092,main,,50.0,surface,0.5,0.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_910_surface_50.0cms0.0deg_3.0m7.5s_0.0deg
+gensbs_093,main,,50.0,surface,0.5,0.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_911_surface_50.0cms0.0deg_3.0m7.5s_45.0deg
+gensbs_094,main,,50.0,surface,0.5,0.0,3.0,7.5,90.0,300.0,base.yml,,singleReRun_912_surface_50.0cms0.0deg_3.0m7.5s_90.0deg
+gensbs_095,main,,50.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_903_surface_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_096,main,,50.0,surface,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,,singleReRun_904_surface_50.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_097,main,,50.0,surface,0.5,0.0,7.0,12.0,90.0,600.0,base.yml,,singleReRun_905_surface_50.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_098,main,,50.0,surface,0.5,45.0,0.0,12.0,0.0,300.0,base.yml,,singleReRun_901_surface_50.0cms45.0deg_0.0m12.0s_0.0deg
+gensbs_099,main,,50.0,surface,0.5,45.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_913_surface_50.0cms45.0deg_3.0m7.5s_0.0deg
+gensbs_100,main,,50.0,surface,0.5,45.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_914_surface_50.0cms45.0deg_3.0m7.5s_45.0deg
+gensbs_101,main,,50.0,surface,0.5,45.0,3.0,7.5,90.0,300.0,base.yml,,singleReRun_915_surface_50.0cms45.0deg_3.0m7.5s_90.0deg
+gensbs_102,main,,50.0,surface,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_906_surface_50.0cms45.0deg_7.0m12.0s_0.0deg
+gensbs_103,main,,50.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,,singleReRun_907_surface_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_104,main,,50.0,surface,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,,singleReRun_908_surface_50.0cms45.0deg_7.0m12.0s_90.0deg
+gensbs_105,main,,50.0,surface,0.5,90.0,0.0,12.0,0.0,300.0,base.yml,,singleReRun_902_surface_50.0cms90.0deg_0.0m12.0s_0.0deg
+gensbs_106,main,,50.0,surface,0.5,90.0,3.0,7.5,0.0,300.0,base.yml,,singleReRun_193_surface_50.0cms90.0deg_3.0m7.5s_0.0deg
+gensbs_107,main,,50.0,surface,0.5,90.0,3.0,7.5,45.0,300.0,base.yml,,singleReRun_194_surface_50.0cms90.0deg_3.0m7.5s_45.0deg
+gensbs_108,main,,50.0,surface,0.5,90.0,3.0,7.5,90.0,300.0,base.yml,,singleReRun_195_surface_50.0cms90.0deg_3.0m7.5s_90.0deg
+gensbs_109,main,,50.0,surface,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,,singleReRun_196_surface_50.0cms90.0deg_7.0m12.0s_0.0deg
+gensbs_110,main,,50.0,surface,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,,singleReRun_197_surface_50.0cms90.0deg_7.0m12.0s_45.0deg
+gensbs_111,main,,50.0,surface,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,,singleReRun_198_surface_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_112,main,,50.0,5mbsl,0.5,0.0,0.0,7.5,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_161_5mbsl_50.0cms0.0deg_0.0m7.5s_0.0deg
+gensbs_113,main,,50.0,5mbsl,0.5,0.0,0.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_160_5mbsl_50.0cms0.0deg_0.0m12.0s_0.0deg
+gensbs_114,main,,50.0,5mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_162_5mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_115,main,,50.0,5mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_163_5mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_116,main,,50.0,5mbsl,0.5,0.0,7.0,12.0,90.0,600.0,base_5mbsl_10mbsl.yml,,singleReRun_164_5mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_117,main,,50.0,5mbsl,0.5,45.0,0.0,7.5,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_166_5mbsl_50.0cms45.0deg_0.0m7.5s_0.0deg
+gensbs_118,main,,50.0,5mbsl,0.5,45.0,0.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_165_5mbsl_50.0cms45.0deg_0.0m12.0s_0.0deg
+gensbs_119,main,,50.0,5mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_167_5mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+gensbs_120,main,,50.0,5mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_168_5mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_121,main,,50.0,5mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_169_5mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+gensbs_122,main,,50.0,5mbsl,0.5,90.0,0.0,7.5,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_171_5mbsl_50.0cms90.0deg_0.0m7.5s_0.0deg
+gensbs_123,main,,50.0,5mbsl,0.5,90.0,0.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_170_5mbsl_50.0cms90.0deg_0.0m12.0s_0.0deg
+gensbs_124,main,,50.0,5mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_172_5mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+gensbs_125,main,,50.0,5mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_173_5mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+gensbs_126,main,,50.0,5mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_174_5mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_127,main,,50.0,10mbsl,0.5,0.0,0.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_148_10mbsl_50.0cms0.0deg_0.0m12.0s_0.0deg
+gensbs_128,main,,50.0,10mbsl,0.5,0.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_149_10mbsl_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_129,main,,50.0,10mbsl,0.5,0.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_150_10mbsl_50.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_130,main,,50.0,10mbsl,0.5,0.0,7.0,12.0,90.0,1200.0,base_5mbsl_10mbsl.yml,,singleReRun_151_10mbsl_50.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_131,main,,50.0,10mbsl,0.5,45.0,0.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_152_10mbsl_50.0cms45.0deg_0.0m12.0s_0.0deg
+gensbs_132,main,,50.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_153_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg
+gensbs_133,main,,50.0,10mbsl,0.5,45.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_154_10mbsl_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_134,main,,50.0,10mbsl,0.5,45.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_155_10mbsl_50.0cms45.0deg_7.0m12.0s_90.0deg
+gensbs_135,main,,50.0,10mbsl,0.5,90.0,0.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_156_10mbsl_50.0cms90.0deg_0.0m12.0s_0.0deg
+gensbs_136,main,,50.0,10mbsl,0.5,90.0,7.0,12.0,0.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_157_10mbsl_50.0cms90.0deg_7.0m12.0s_0.0deg
+gensbs_137,main,,50.0,10mbsl,0.5,90.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_158_10mbsl_50.0cms90.0deg_7.0m12.0s_45.0deg
+gensbs_138,main,,50.0,10mbsl,0.5,90.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,singleReRun_159_10mbsl_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_801,compliance,warp EA x0.5,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_802,compliance,warp EA x0.5,25.0,surface,0.5,0.0,7.0,12.0,45.0,900.0,base.yml,gensbs_007,singleReRun_7_surface_50.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_803,compliance,warp EA x0.5,25.0,surface,0.5,0.0,7.0,12.0,90.0,300.0,base.yml,gensbs_008,singleReRun_8_surface_50.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_804,compliance,warp EA x0.5,25.0,surface,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,gensbs_014,singleReRun_14_surface_50.0cms45.0deg_7.0m12.0s_0.0deg
+gensbs_805,compliance,warp EA x0.5,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gensbs_015,singleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_806,compliance,warp EA x0.5,25.0,surface,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,gensbs_016,singleReRun_16_surface_50.0cms45.0deg_7.0m12.0s_90.0deg
+gensbs_807,compliance,warp EA x0.5,25.0,surface,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,gensbs_022,singleReRun_22_surface_50.0cms90.0deg_7.0m12.0s_0.0deg
+gensbs_808,compliance,warp EA x0.5,25.0,surface,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,gensbs_023,singleReRun_23_surface_50.0cms90.0deg_7.0m12.0s_45.0deg
+gensbs_809,compliance,warp EA x0.5,25.0,surface,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,gensbs_024,singleReRun_24_surface_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_810,compliance,warp EA x2,50.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_095,singleReRun_903_surface_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_811,compliance,warp EA x2,50.0,surface,0.5,0.0,7.0,12.0,45.0,300.0,base.yml,gensbs_096,singleReRun_904_surface_50.0cms0.0deg_7.0m12.0s_45.0deg
+gensbs_812,compliance,warp EA x2,50.0,surface,0.5,0.0,7.0,12.0,90.0,600.0,base.yml,gensbs_097,singleReRun_905_surface_50.0cms0.0deg_7.0m12.0s_90.0deg
+gensbs_813,compliance,warp EA x2,50.0,surface,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,gensbs_102,singleReRun_906_surface_50.0cms45.0deg_7.0m12.0s_0.0deg
+gensbs_814,compliance,warp EA x2,50.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gensbs_103,singleReRun_907_surface_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_815,compliance,warp EA x2,50.0,surface,0.5,45.0,7.0,12.0,90.0,300.0,base.yml,gensbs_104,singleReRun_908_surface_50.0cms45.0deg_7.0m12.0s_90.0deg
+gensbs_816,compliance,warp EA x2,50.0,surface,0.5,90.0,7.0,12.0,0.0,300.0,base.yml,gensbs_109,singleReRun_196_surface_50.0cms90.0deg_7.0m12.0s_0.0deg
+gensbs_817,compliance,warp EA x2,50.0,surface,0.5,90.0,7.0,12.0,45.0,300.0,base.yml,gensbs_110,singleReRun_197_surface_50.0cms90.0deg_7.0m12.0s_45.0deg
+gensbs_818,compliance,warp EA x2,50.0,surface,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,gensbs_111,singleReRun_198_surface_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_701,dropper,dropper diameter +1 SD,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dropperDhigh
+gensbs_702,dropper,dropper diameter -1 SD,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dropperDlow
+gensbs_703,dropper,dropper weight maximum,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dropperWmax
+gensbs_704,dropper,dropper weight minimum,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dropperWmin
+gensbs_501,moderateSea,,50.0,5mbsl,0.5,0.0,3.0,7.5,0.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_1_5mbsl_50.0cms0.0deg_3.0m7.5s_0.0deg
+gensbs_502,moderateSea,,50.0,5mbsl,0.5,0.0,3.0,7.5,45.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_2_5mbsl_50.0cms0.0deg_3.0m7.5s_45.0deg
+gensbs_503,moderateSea,,50.0,5mbsl,0.5,0.0,3.0,7.5,90.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_3_5mbsl_50.0cms0.0deg_3.0m7.5s_90.0deg
+gensbs_504,moderateSea,,50.0,5mbsl,0.5,45.0,3.0,7.5,0.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_4_5mbsl_50.0cms45.0deg_3.0m7.5s_0.0deg
+gensbs_505,moderateSea,,50.0,5mbsl,0.5,45.0,3.0,7.5,45.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_5_5mbsl_50.0cms45.0deg_3.0m7.5s_45.0deg
+gensbs_506,moderateSea,,50.0,5mbsl,0.5,45.0,3.0,7.5,90.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_6_5mbsl_50.0cms45.0deg_3.0m7.5s_90.0deg
+gensbs_507,moderateSea,,50.0,5mbsl,0.5,90.0,3.0,7.5,0.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_7_5mbsl_50.0cms90.0deg_3.0m7.5s_0.0deg
+gensbs_508,moderateSea,,50.0,5mbsl,0.5,90.0,3.0,7.5,45.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_8_5mbsl_50.0cms90.0deg_3.0m7.5s_45.0deg
+gensbs_509,moderateSea,,50.0,5mbsl,0.5,90.0,3.0,7.5,90.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_9_5mbsl_50.0cms90.0deg_3.0m7.5s_90.0deg
+gensbs_510,moderateSea,,50.0,10mbsl,0.5,0.0,3.0,7.5,0.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_10_10mbsl_50.0cms0.0deg_3.0m7.5s_0.0deg
+gensbs_511,moderateSea,,50.0,10mbsl,0.5,0.0,3.0,7.5,45.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_11_10mbsl_50.0cms0.0deg_3.0m7.5s_45.0deg
+gensbs_512,moderateSea,,50.0,10mbsl,0.5,0.0,3.0,7.5,90.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_12_10mbsl_50.0cms0.0deg_3.0m7.5s_90.0deg
+gensbs_513,moderateSea,,50.0,10mbsl,0.5,45.0,3.0,7.5,0.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_13_10mbsl_50.0cms45.0deg_3.0m7.5s_0.0deg
+gensbs_514,moderateSea,,50.0,10mbsl,0.5,45.0,3.0,7.5,45.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_14_10mbsl_50.0cms45.0deg_3.0m7.5s_45.0deg
+gensbs_515,moderateSea,,50.0,10mbsl,0.5,45.0,3.0,7.5,90.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_15_10mbsl_50.0cms45.0deg_3.0m7.5s_90.0deg
+gensbs_516,moderateSea,,50.0,10mbsl,0.5,90.0,3.0,7.5,0.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_16_10mbsl_50.0cms90.0deg_3.0m7.5s_0.0deg
+gensbs_517,moderateSea,,50.0,10mbsl,0.5,90.0,3.0,7.5,45.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_17_10mbsl_50.0cms90.0deg_3.0m7.5s_45.0deg
+gensbs_518,moderateSea,,50.0,10mbsl,0.5,90.0,3.0,7.5,90.0,300.0,base_5mbsl_10mbsl.yml,,singleM4_18_10mbsl_50.0cms90.0deg_3.0m7.5s_90.0deg
+gensbs_401,opposingCurrent,,35.0,surface,0.5,120.0,3.0,7.5,45.0,300.0,base.yml,,singleOpp35_1_surface_50.0cms120.0deg_3.0m7.5s_45.0deg
+gensbs_402,opposingCurrent,,35.0,surface,0.5,120.0,7.0,12.0,45.0,300.0,base.yml,,singleOpp35_4_surface_50.0cms120.0deg_7.0m12.0s_45.0deg
+gensbs_403,opposingCurrent,,35.0,surface,0.5,135.0,3.0,7.5,45.0,300.0,base.yml,,singleOpp35_2_surface_50.0cms135.0deg_3.0m7.5s_45.0deg
+gensbs_404,opposingCurrent,,35.0,surface,0.5,135.0,7.0,12.0,45.0,300.0,base.yml,,singleOpp35_5_surface_50.0cms135.0deg_7.0m12.0s_45.0deg
+gensbs_405,opposingCurrent,,35.0,surface,0.5,150.0,3.0,7.5,45.0,300.0,base.yml,,singleOpp35_3_surface_50.0cms150.0deg_3.0m7.5s_45.0deg
+gensbs_406,opposingCurrent,,35.0,surface,0.5,150.0,7.0,12.0,45.0,300.0,base.yml,,singleOpp35_6_surface_50.0cms150.0deg_7.0m12.0s_45.0deg
+gensbs_407,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,45.0,300.0,base_5mbsl_10mbsl.yml,,singleOpp135_1_5mbsl_50.0cms135.0deg_7.0m12.0s_45.0deg
+gensbs_408,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,singleOpp135_2_5mbsl_50.0cms135.0deg_7.0m12.0s_90.0deg
+gensbs_601,scope,scope 4:1,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_602,scope,scope 5:1,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg
+gensbs_603,scope,scope 4:1,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gensbs_015,singleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_604,scope,scope 5:1,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gensbs_015,singleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg
+gensbs_605,scope,scope 4:1,25.0,surface,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,gensbs_024,singleReRun_24_surface_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_606,scope,scope 5:1,25.0,surface,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,gensbs_024,singleReRun_24_surface_50.0cms90.0deg_7.0m12.0s_90.0deg
+gensbs_301,segmentLength,all rope segments halved,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_segAll0.5
+gensbs_302,segmentLength,dropper segments halved,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_segDroppers0.5
+gensbs_201,timestep,maxTimeStep 0.05. s,25.0,surface,0.5,0.0,3.0,7.5,90.0,600.0,base.yml,gensbs_005,singleReRun_5_surface_50.0cms0.0deg_3.0m7.5s_90.0deg_dtmax0.05
+gensbs_202,timestep,maxTimeStep 0.1. s,25.0,surface,0.5,0.0,3.0,7.5,90.0,600.0,base.yml,gensbs_005,singleReRun_5_surface_50.0cms0.0deg_3.0m7.5s_90.0deg_dtmax0.1
+gensbs_203,timestep,maxTimeStep 0.05. s,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dtmax0.05
+gensbs_204,timestep,maxTimeStep 0.1. s,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dtmax0.1
