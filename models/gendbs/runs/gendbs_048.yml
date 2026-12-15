@@ -1,6 +1,8 @@
 %YAML 1.1
 ---
 BaseFile: ../base.yml
+General:
+  StageDuration: [120, 300, 300]
 Environment:
   WaterDepth: 35
   WaveTrains:

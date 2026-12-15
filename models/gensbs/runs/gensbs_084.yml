@@ -2,7 +2,7 @@
 ---
 BaseFile: ../base_5mbsl_10mbsl.yml
 General:
-  StageDuration: [120, 600]
+  StageDuration: [120, 600, 300]
 Environment:
   WaveTrains:
     - Name: Wave1

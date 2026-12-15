@@ -2,7 +2,7 @@
 ---
 BaseFile: ../base.yml
 General:
-  StageDuration: [120, 900]
+  StageDuration: [120, 900, 300]
 Environment:
   WaterDepth: 50
   WaveTrains:

@@ -2,7 +2,7 @@
 ---
 BaseFile: ../base.yml
 General:
-  StageDuration: [120, 600]
+  StageDuration: [120, 600, 300]
 Environment:
   WaveTrains:
     - Name: Wave1

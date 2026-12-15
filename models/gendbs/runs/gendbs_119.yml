@@ -5,7 +5,7 @@ General:
   StaticsMaxIterations: 20000
   StaticsMinDamping: 5
   StaticsMaxDamping: 50
-  StageDuration: [120, 600]
+  StageDuration: [120, 600, 300]
 Environment:
   WaterDepth: 50
   WaveTrains:

@@ -2,6 +2,7 @@
 ---
 BaseFile: ../base_5mbsl_10mbsl.yml
 General:
+  StageDuration: [120, 300, 300, 300]
   StaticsMaxIterations: 20000
   StaticsMinDamping: 5
   StaticsMaxDamping: 50
