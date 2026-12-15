@@ -1,7 +1,7 @@
 """Fig S1: effective tension at the anchor end of both warps over the whole of run gensbs_054
 (Gen-Sbs, 35 m, surface, 50 cm/s current at 0 deg, 7 m / 12 s waves at 0 deg).
-(a) both warps, with the build-up stage and the analysis window (final 100 s trimmed to whole wave periods) shaded;
-(b) the trailing warp on its own scale.
+(A) both warps, with the build-up stage and the analysis window (final 100 s trimmed to whole wave periods) shaded;
+(B) the trailing warp on its own scale.
 Needs the simulation file (see analysis/runSimulations.py).
 Usage: python figS1_timeSeries.py [path to gensbs_054.sim]"""
 import os
@@ -71,8 +71,8 @@ def main():
         for s in ('top', 'right'):
             a.spines[s].set_visible(False)
 
-    ax.plot(t, T1, color=C_LEAD, lw=0.6, label=f'Warp 1 (leading) - {warp1.Name}', zorder=3)
-    ax.plot(t, T2, color=C_TRAIL, lw=0.6, label=f'Warp 2 (trailing) - {warp2.Name}', zorder=3)
+    ax.plot(t, T1, color=C_LEAD, lw=0.6, label='Leading warp', zorder=3)
+    ax.plot(t, T2, color=C_TRAIL, lw=0.6, label='Trailing warp', zorder=3)
     ax.set_ylabel('Effective tension at\nanchor end (te-f)')
     top = T1.max() * 1.25
     ax.set_ylim(-0.4, top)
@@ -84,7 +84,7 @@ def main():
                 ha='right', va='top', fontsize=8, color=INK, arrowprops=dict(arrowstyle='-', color=INK2, lw=0.5))
     ax.plot(t[m2], T2[m2], 'o', ms=5, mfc='none', mec=INK, mew=1.0, zorder=5, clip_on=False)
     ax.legend(loc='center left', bbox_to_anchor=(0.30, 0.42), frameon=False, handlelength=1.6)
-    ax.text(-0.085, 1.0, '(a)', transform=ax.transAxes, fontsize=9, fontweight='bold', va='top')
+    ax.text(-0.085, 1.0, 'A', transform=ax.transAxes, fontsize=10, fontweight='bold', va='top')
 
     bx.plot(t, T2, color=C_TRAIL, lw=0.6, zorder=3)
     lo, hi = min(-0.02, T2.min() * 1.1), T2[i0:].max() * 1.6
@@ -92,12 +92,12 @@ def main():
     bx.plot(t[m2], T2[m2], 'o', ms=5, mfc='none', mec=INK, mew=1.0, zorder=5, clip_on=False)
     bx.annotate(f'max {T2[m2]:.3f} te-f', (t[m2], T2[m2]), xytext=(-8, 2), textcoords='offset points',
                 ha='right', va='bottom', fontsize=8, color=INK)
-    bx.text(0.01, 0.96, 'Warp 2 (trailing) on its own scale - nearly slack '
+    bx.text(0.01, 0.96, 'Trailing warp on its own scale: nearly slack '
             f'(window mean {T2[i0:].mean():.3f}, min {T2[i0:].min():.3f} te-f)',
             transform=bx.transAxes, ha='left', va='top', fontsize=8, color=INK2)
     bx.set_ylabel('Trailing warp (te-f)')
     bx.set_xlabel('Simulation time (s)')
-    bx.text(-0.085, 1.0, '(b)', transform=bx.transAxes, fontsize=9, fontweight='bold', va='top')
+    bx.text(-0.085, 1.0, 'B', transform=bx.transAxes, fontsize=10, fontweight='bold', va='top')
     if T2.max() > hi:
         bx.text(0.995, 0.96, f'build-up transient to {T2.max():.2f} te-f clipped', transform=bx.transAxes,
                 ha='right', va='top', fontsize=8, color=INK2)
