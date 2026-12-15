@@ -48,11 +48,12 @@ INK, INK2, GRID = '#0b0b0b', '#52514e', '#d8d8d4'
 MARKER_LW, MARKER_S = 1.0, 28
 DODGE = {i: (i - 1.5) * 3.4 for i in range(len(SERIES))}   # small angular offset per series
 # (column, radial label, r min, r max, r ticks, gid)
-PANELS = [('maxTensionWarp1', 'Leading warp — max. tension (te-f)', 0.0, 13.0, [4, 8, 12], 'leading'),
-          ('maxTensionWarp2', 'Trailing warp — max. tension (te-f)', 0.0, 13.0, [4, 8, 12], 'trailing')]
-X1, X2 = 0.085, 0.565
-YS = [(y * 215.0 + 13.0) / HEIGHT_MM for y in (0.665, 0.385, 0.105)]
-W, H = 0.375, 0.255 * 215.0 / HEIGHT_MM
+PANELS = [('maxTensionWarp1', 'Max. tension (te-f)', 0.0, 13.0, [4, 8, 12], 'leading'),
+          ('maxTensionWarp2', 'Max. tension (te-f)', 0.0, 13.0, [4, 8, 12], 'trailing')]
+TITLES = ['(i) Leading warp', '(ii) Trailing warp']
+X1, X2 = 0.065, 0.545
+YS = [0.700, 0.410, 0.120]
+W, H = 0.356, 0.228
 
 
 def load():
@@ -111,7 +112,7 @@ def polarAxes(ax, rmin, rmax, rticks, rlabel, arrows=False):
     ax.set_thetamin(-14)
     ax.set_thetamax(104)
     ax.set_ylim(rmin, rmax)
-    labels = ['0° ←', '45°', '90° ↓'] if arrows else ['0°', '45°', '90°']
+    labels = ['0° ←', r'$\swarrow$ 45°', '90° ↓'] if arrows else ['0°', '45°', '90°']
     ax.set_thetagrids([0, 45, 90], labels=labels, fontsize=8)
     ax.tick_params(axis='x', pad=1 if arrows else 0, colors=INK2)
     ax.grid(True, color=GRID, lw=0.5)
@@ -128,6 +129,30 @@ def polarAxes(ax, rmin, rmax, rticks, rlabel, arrows=False):
     for lab in ax.get_xticklabels():
         lab.set_horizontalalignment('left')
     ax.spines['polar'].set_color(GRID)
+    for ang in (63, 24):
+        arcText(ax, 'Wave direction', ang, rmax * 1.06, gid=f'{gid}_wavedir_{ang}', fontsize=8.5, color=INK2)
+
+
+def arcText(ax, s, centre, r, gid, **kw):
+    """Write s letter by letter along the arc of radius r, centred on angle centre (deg), reading clockwise."""
+    rend = ax.figure.canvas.get_renderer()
+    o, p = ax.transData.transform([(0, 0), (np.deg2rad(centre), r)])
+    R = np.hypot(*(p - o))   # arc radius in display units
+
+    def width(ch):
+        t = ax.text(0, 0, ch, **kw)
+        w = t.get_window_extent(rend).width
+        t.remove()
+        return w
+    space = width('n n') - width('nn')
+    widths = [space if ch == ' ' else width(ch) for ch in s]
+    a = centre + np.rad2deg(sum(widths) / R) / 2
+    for i, (ch, w) in enumerate(zip(s, widths)):
+        mid = a - np.rad2deg(w / 2 / R)
+        ax.text(np.deg2rad(mid), r, ch, rotation=mid - 90, rotation_mode='anchor', ha='center', va='baseline',
+                gid=f'{gid}_{i}', **kw)
+        a -= np.rad2deg(w / R)
+
 
 def saveTiff(png):
     """Flatten onto white and write an RGB TIFF beside the PNG."""
@@ -159,12 +184,14 @@ def main():
                            facecolors='none', edgecolors=pal[pi], linewidths=MARKER_LW, alpha=.95, zorder=3)
             for d in NAME:
                 ax.plot(th, np.full_like(th, ref[(d, cd, col)]), color=INK2, zorder=2, **REF_STYLE[d])
-            fig.text((X1 if c == 0 else X2) + W, YS[r] + H, '(i)' if c == 0 else '(ii)', fontsize=9,
-                     fontweight='bold', color=INK, ha='right', va='top', gid=f'panel_c{cd:.0f}_{tag}')
-        fig.text(0.004, YS[r] + H + 0.01, 'ABC'[r], fontsize=11, fontweight='bold', color=INK,
-                 ha='left', va='top', gid=f'panel_c{cd:.0f}')
-        fig.text(0.012, YS[r] + H / 2, f'Current direction  {cd:.0f}°', fontsize=8.5, color=INK,
-                 ha='center', va='center', rotation=90, gid=f'rowlabel_c{cd:.0f}')
+            fig.text((X1 if c == 0 else X2) + W + 0.04, YS[r] + H, TITLES[c], fontsize=9, color=INK,
+                     ha='right', va='top', gid=f'panel_c{cd:.0f}_{tag}')
+        top = YS[r] + H + 0.032
+        fig.text(0.004, top, 'ABC'[r], fontsize=11, fontweight='bold', color=INK, ha='left', va='bottom',
+                 gid=f'panel_c{cd:.0f}')
+        speed = data['gensbs'].currentSpeed.iloc[0] * 100
+        fig.text(0.045, top, f'Current speed: {speed:g} cm·s$^{{-1}}$  |  Current direction {cd:.0f}°', fontsize=9.5,
+                 fontweight='bold', color=INK, ha='left', va='bottom', gid=f'rowlabel_c{cd:.0f}')
 
     conventionKey(fig, [0.03, 0.008, 0.16, 0.10])
     lax = fig.add_axes([0.43, 0.010, 0.56, 0.095])
