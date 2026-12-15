@@ -1,51 +1,40 @@
-"""Has each storm run settled over the analysis window (last 50% of the dynamic stage)?
+"""Settling test (Part 1, Section 2.4).
 
-Compares the first and last quarters of the window: the ratio of warp tension ranges and the
-horizontal drift of the backbone mid-point. Writes results/sensitivity/settling.csv."""
-import os
+Compares the analysis window (see tension.py) with the window of the same length immediately before it.
+A run has settled when its mean warp tension changes by no more than 1% and its maximum by no more than 2%;
+runs that had not were extended in 300 s steps (General: StageDuration in the run's model file).
+Writes results/settling_<design>.csv and results/sensitivity/settling_<design>.csv."""
 import numpy as np
-import pandas as pd
 from multiprocessing import Pool
 
 import OrcFxAPI as orca
-from common import REPO, DESIGNS, NUM_PROCESSES, SIM_DIR, runMatrix, loadSim, getWarps
+from common import DESIGNS, NUM_PROCESSES, loadSim, getWarps, saveResults
+from tension import windowLength, jobs
 
-RANGE_TOL = 0.05   # flag a change in tension range larger than 5%
-DRIFT_TOL = 0.5    # m
+MEAN_TOL = 1.0   # %
+MAX_TOL = 2.0    # %
 
 
-def processRun(job):
-    design, runId = job
-    model = loadSim(os.path.join(SIM_DIR, design, f'{runId}.sim'))
-    t = np.asarray(model.SampleTimes(orca.pnWholeSimulation))
-    end = t[-1]
-    quarter = end / 8
-    first = (t >= end / 2) & (t < end / 2 + quarter)
-    last = t >= end - quarter
-
-    row = dict(runId=runId, design=design, dynamic_s=end)
-    for i, w in enumerate(getWarps(model), start=1):
-        T = np.asarray(w.TimeHistory('Effective Tension', orca.pnWholeSimulation, orca.oeEndB))
-        row[f'rangeRatioWarp{i}'] = np.ptp(T[last]) / max(np.ptp(T[first]), 1.0)
-
-    backbone = model['NBB1']
-    mid = orca.oeArcLength(np.sum(backbone.Length) / 2)
-    x, y = (np.asarray(backbone.TimeHistory(c, orca.pnWholeSimulation, mid)) for c in ('X', 'Y'))
-    row['drift_m'] = float(np.hypot(x[last].mean() - x[first].mean(), y[last].mean() - y[first].mean()))
-    ratios = np.array([row['rangeRatioWarp1'], row['rangeRatioWarp2']])
-    row['settled'] = bool(np.all(np.abs(ratios - 1) <= RANGE_TOL) and row['drift_m'] <= DRIFT_TOL)
-    return row
+def processSimulation(job):
+    runId, simFile, wavePeriod, _ = job
+    model = loadSim(simFile)
+    end = model.simulationTimeStatus.CurrentTime
+    length = windowLength(wavePeriod)
+    mean, peak = [], []
+    for start in (end - 2 * length, end - length):
+        period = orca.SpecifiedPeriod(start, start + length)
+        ts = [np.asarray(w.TimeHistory('Effective Tension', period, orca.oeEndB)) for w in getWarps(model)]
+        mean.append(np.mean([t.mean() for t in ts]))
+        peak.append(max(t.max() for t in ts))
+    result = {'runId': runId, 'endTime': end,
+              'meanChange': 100 * (mean[1] / mean[0] - 1), 'maxChange': 100 * (peak[1] / peak[0] - 1)}
+    result['settled'] = abs(result['meanChange']) <= MEAN_TOL and abs(result['maxChange']) <= MAX_TOL
+    print(f"{runId}: {result['meanChange']:+.2f}% mean, {result['maxChange']:+.2f}% max")
+    return result
 
 
 if __name__ == '__main__':
-    jobs = []
     for design in DESIGNS:
-        rm = runMatrix(design)
-        rm = rm[(rm.series == 'main') & (rm.waveHeight == 7)]
-        jobs += [(design, r) for r in rm.runId]
-    with Pool(NUM_PROCESSES) as pool:
-        df = pd.DataFrame(pool.map(processRun, jobs, chunksize=1))
-    os.makedirs(os.path.join(REPO, 'results', 'sensitivity'), exist_ok=True)
-    df.to_csv(os.path.join(REPO, 'results', 'sensitivity', 'settling.csv'), index=False)
-    print(df.groupby('design').settled.agg(['sum', 'count']))
-    print(df[~df.settled].round(2).to_string(index=False))
+        with Pool(NUM_PROCESSES) as pool:
+            rows = pool.map(processSimulation, jobs(design), chunksize=1)
+        saveResults(design, rows, 'settling', sensitivity=True)

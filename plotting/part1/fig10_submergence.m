@@ -44,7 +44,7 @@ grid(ax, 'on')
 ax.XGrid = 'off';
 addCurrentGroupLabels(ax, yMax - 0.45, 3);
 for hh = {h0, h45, h90}
-    labelBarBases(ax, hh{1}, {'0', '5', '10'}, 6.5);
+    labelBarBases(ax, hh{1}, {'0', '5', '10'}, 8);
 end
 ax.Title.Units = 'normalized';
 ax.Title.Position(1) = (0.5 - ax.Position(1)) / ax.Position(3);

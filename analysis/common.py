@@ -49,9 +49,9 @@ def saveResults(design, rows, name, sensitivity=False):
     rm = runMatrix(design)
     df = rm.merge(res, on='runId', how='inner').sort_values('runId')
     metrics = [c for c in res.columns if c != 'runId']
-    main = df[df.series == 'main']
+    main = df[df.series == 'main'].dropna(axis=1, how='all')   # base* columns apply to sensitivity rows only
     if len(main):
-        main[['runId'] + PARAMS + metrics].to_csv(os.path.join(REPO, 'results', f'{name}_{design}.csv'), index=False)
+        main[['runId'] + PARAMS + [m for m in metrics if m in main]].to_csv(os.path.join(REPO, 'results', f'{name}_{design}.csv'), index=False)
     sens = df[df.series != 'main']
     if sensitivity and len(sens):
         os.makedirs(os.path.join(REPO, 'results', 'sensitivity'), exist_ok=True)

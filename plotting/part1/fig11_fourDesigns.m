@@ -235,8 +235,8 @@ set(axSub2,'Position', [0.0767    0.0735    0.6450 0.4075])
 set(lgd1Single, 'Position', [0.7300 0.6422 0.2592 0.2453])
 set(lgd2Single, 'Position', [0.7300 0.1523 0.2592 0.2453])
 designLabels = {'GS', 'GD', 'OS', 'OD'};   % abbreviations, defined in the legend
-for hh = {h01, h451, h901}, labelBarBases(axSub1, hh{1}, designLabels, 6.5); end
-for hh = {h02, h452, h902}, labelBarBases(axSub2, hh{1}, designLabels, 6.5); end
+for hh = {h01, h451, h901}, labelBarBases(axSub1, hh{1}, designLabels, 8); end
+for hh = {h02, h452, h902}, labelBarBases(axSub2, hh{1}, designLabels, 8); end
 axSub1.Title.Units = 'normalized';
 axSub1.Title.Position(1) = (0.5 - axSub1.Position(1)) / axSub1.Position(3);
 axSub1.Title.Position(2) = 1.02;

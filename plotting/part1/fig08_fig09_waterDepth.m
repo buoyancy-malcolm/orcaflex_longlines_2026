@@ -69,7 +69,7 @@ ylim([0 yMax])
 finishPanel(axDouble2, h02, h452, h902, data.tens2Surface_7, yMax, depthLabels, 'Gen-Dbs, 7 m waves');
 lgdDouble2 = createWaveLegend(axDouble2, h02, h452, h902, 7, 12, lgd2Position);
 
-saveFigures('fig08_fig09');
+saveFigures({'fig08', 'fig09'});
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%    FUNCTIONS    %%%%%%%%%%%%%%%%%%%%%%%%
@@ -78,7 +78,7 @@ grid(ax, 'on')
 ax.XGrid = 'off';
 addCurrentGroupLabels(ax, yMax - 0.5, 3);
 for hh = {h0, h45, h90}
-    labelBarBases(ax, hh{1}, depthLabels, 6.5);
+    labelBarBases(ax, hh{1}, depthLabels, 8);
 end
 end
 

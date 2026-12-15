@@ -1,11 +1,12 @@
 """Fig 7: maximum leading and trailing warp tension of the surface Gen-Sbs and Gen-Dbs in 35 m,
 50 cm/s current, 3 m and 7 m waves. Rows are current direction, the polar angle is wave direction.
 Arcs give the currents-only tension of the same warp (no waves).
-Writes output/fig07.png (600 dpi), .pdf and an editable .svg (named groups)."""
+Writes output/fig07.png and .tif (600 dpi), .pdf and an editable .svg (named groups)."""
 import os
 import numpy as np
 import pandas as pd
 import matplotlib
+from PIL import Image
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
@@ -22,7 +23,7 @@ CDIRS = [0.0, 45.0, 90.0]
 plt.rcParams.update({
     'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Helvetica', 'DejaVu Sans'],
     'font.size': 8, 'axes.labelsize': 8.5, 'axes.titlesize': 9,
-    'xtick.labelsize': 7.5, 'ytick.labelsize': 7.5, 'legend.fontsize': 7.5,
+    'xtick.labelsize': 8, 'ytick.labelsize': 8, 'legend.fontsize': 8,
     'axes.linewidth': 0.6, 'xtick.major.width': 0.6, 'ytick.major.width': 0.6,
     'pdf.fonttype': 42, 'ps.fonttype': 42, 'svg.fonttype': 'none',
 })
@@ -89,18 +90,18 @@ def conventionKey(fig, rect):
     ax.plot([-0.45, 0.45], [0, 0], color=INK, lw=2.0, solid_capstyle='butt', zorder=3)
     ax.plot(np.linspace(-0.36, 0.36, 4), np.zeros(4), 'o', ms=2.4, mfc='white', mec=INK, mew=0.6, zorder=4)
     ax.plot([-0.75, 1.3], [0, 0], color=GRID, lw=0.6, zorder=1)
-    ax.text(0.0, -0.09, 'backbone', fontsize=6.3, color=INK2, ha='center', va='top')
+    ax.text(0.0, -0.09, 'backbone', fontsize=8, color=INK2, ha='center', va='top')
     for ang in (0, 45, 90):
         t = np.deg2rad(ang)
         ax.annotate('', xy=(0.62 * np.cos(t), 0.62 * np.sin(t)), xytext=(1.30 * np.cos(t), 1.30 * np.sin(t)),
                     arrowprops=dict(arrowstyle='-|>', color=INK2, lw=0.9, mutation_scale=7))
-        ax.text(1.40 * np.cos(t), 1.40 * np.sin(t), f'{ang}°', fontsize=6.8, color=INK2,
+        ax.text(1.40 * np.cos(t), 1.40 * np.sin(t), f'{ang}°', fontsize=8, color=INK2,
                 ha='left' if ang < 90 else 'center', va='center' if ang < 90 else 'bottom')
     tt = np.linspace(0, np.pi / 2, 40)
     ax.plot(0.95 * np.cos(tt), 0.95 * np.sin(tt), color=GRID, lw=0.6, zorder=1)
     fig.text(rect[0] + rect[2] + 0.005, rect[1] + rect[3] * 0.62,
              'radius = max. warp tension (te-f)\nangle = wave direction',
-             fontsize=7.2, color=INK, ha='left', va='center', linespacing=1.4, gid='convention_text')
+             fontsize=8, color=INK, ha='left', va='center', linespacing=1.4, gid='convention_text')
 
 
 def polarAxes(ax, rmin, rmax, rticks, rlabel, arrows=False):
@@ -111,22 +112,29 @@ def polarAxes(ax, rmin, rmax, rticks, rlabel, arrows=False):
     ax.set_thetamax(104)
     ax.set_ylim(rmin, rmax)
     labels = ['0° ←', '45°', '90° ↓'] if arrows else ['0°', '45°', '90°']
-    ax.set_thetagrids([0, 45, 90], labels=labels, fontsize=7.5)
+    ax.set_thetagrids([0, 45, 90], labels=labels, fontsize=8)
     ax.tick_params(axis='x', pad=1 if arrows else 0, colors=INK2)
     ax.grid(True, color=GRID, lw=0.5)
-    ax.set_ylabel(rlabel, fontsize=7.8, color=INK2, labelpad=18)
+    ax.set_ylabel(rlabel, fontsize=8, color=INK2, labelpad=18)
     ax.yaxis.label.set_gid(f'{gid}_ylabel')
     # radial labels placed by hand (set_rlabel_position is ignored once thetamin/max are set)
     ax.set_yticks(rticks)
     ax.set_yticklabels([])
     for r in rticks:
-        t = ax.text(np.deg2rad(110), r, f'{r:g}', fontsize=6.8, color=INK2, ha='center', va='center',
+        t = ax.text(np.deg2rad(110), r, f'{r:g}', fontsize=8, color=INK2, ha='center', va='center',
                     bbox=dict(boxstyle='round,pad=0.15', facecolor='white', edgecolor='none', alpha=.8))
         t.set_gid(f'{gid}_rtick_{r:g}')
         t.get_bbox_patch().set_gid(f'{gid}_rtick_{r:g}_bg')
     for lab in ax.get_xticklabels():
         lab.set_horizontalalignment('left')
     ax.spines['polar'].set_color(GRID)
+
+def saveTiff(png):
+    """Flatten onto white and write an RGB TIFF beside the PNG."""
+    im = Image.open(png).convert('RGBA')
+    flat = Image.new('RGB', im.size, 'white')
+    flat.paste(im, mask=im.getchannel('A'))
+    flat.save(png[:-4] + '.tif', dpi=(600, 600), compression='tiff_lzw')
 
 
 def main():
@@ -151,6 +159,10 @@ def main():
                            facecolors='none', edgecolors=pal[pi], linewidths=MARKER_LW, alpha=.95, zorder=3)
             for d in NAME:
                 ax.plot(th, np.full_like(th, ref[(d, cd, col)]), color=INK2, zorder=2, **REF_STYLE[d])
+            fig.text((X1 if c == 0 else X2) + W, YS[r] + H, '(i)' if c == 0 else '(ii)', fontsize=9,
+                     fontweight='bold', color=INK, ha='right', va='top', gid=f'panel_c{cd:.0f}_{tag}')
+        fig.text(0.004, YS[r] + H + 0.01, 'ABC'[r], fontsize=11, fontweight='bold', color=INK,
+                 ha='left', va='top', gid=f'panel_c{cd:.0f}')
         fig.text(0.012, YS[r] + H / 2, f'Current direction  {cd:.0f}°', fontsize=8.5, color=INK,
                  ha='center', va='center', rotation=90, gid=f'rowlabel_c{cd:.0f}')
 
@@ -161,11 +173,12 @@ def main():
     handles = [Line2D([], [], ls='none', marker=mk, mfc='none', mec=INK2, mew=MARKER_LW, ms=6, label=lab)
                for _, mk, lab, _, _ in SERIES]
     handles += [Line2D([], [], color=INK2, label=f'currents only, {NAME[d]}', **REF_STYLE[d]) for d in NAME]
-    lax.legend(handles=[handles[i] for i in (0, 1, 4, 2, 3, 5)], loc='center', fontsize=7.2, frameon=False,
+    lax.legend(handles=[handles[i] for i in (0, 1, 4, 2, 3, 5)], loc='center', fontsize=8, frameon=False,
                ncol=2, columnspacing=2.0, handlelength=2.2, handletextpad=0.5, labelspacing=0.7)
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     fig.savefig(OUT + '.png', dpi=600, facecolor='white')
+    saveTiff(OUT + '.png')
     fig.savefig(OUT + '.pdf', facecolor='white')
     fig.savefig(OUT + '_editable.svg', facecolor='white')
 

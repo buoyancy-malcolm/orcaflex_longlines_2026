@@ -1,0 +1,17 @@
+runId,series,variant,derivedFrom,waterDepth,submergence,currentSpeed,currentDirection,waveHeight,wavePeriod,waveDirection,endTime,meanChange,maxChange,settled
+gendbs_201,timestep,maxTimeStep 0.05 s,gendbs_015,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,0.2484963364273618,0.04300337049574221,True
+gendbs_202,timestep,maxTimeStep 0.1 s,gendbs_015,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,0.24764693199783583,0.042716089635952414,True
+gendbs_301,segmentLength,all rope segments halved,gendbs_015,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,0.2620175037671757,0.046491382580882146,True
+gendbs_302,segmentLength,dropper segments halved,gendbs_015,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,0.25936901528496037,0.045455552182693815,True
+gendbs_401,opposingCurrent,,,35.0,surface,0.5,120.0,3.0,7.5,45.0,300.0,0.12730250668397947,0.027083576356057293,True
+gendbs_402,opposingCurrent,,,35.0,surface,0.5,120.0,7.0,12.0,45.0,300.0,0.37767531167693935,0.13042661608522188,True
+gendbs_403,opposingCurrent,,,35.0,surface,0.5,135.0,3.0,7.5,45.0,300.0,0.1912814633723947,0.0397781695614885,True
+gendbs_404,opposingCurrent,,,35.0,surface,0.5,135.0,7.0,12.0,45.0,300.0,0.2855216650035741,0.08611332477361788,True
+gendbs_405,opposingCurrent,,,35.0,surface,0.5,150.0,3.0,7.5,45.0,300.0,0.3444210814413484,0.07669704147459377,True
+gendbs_406,opposingCurrent,,,35.0,surface,0.5,150.0,7.0,12.0,45.0,300.0,0.3912594547979431,0.08277908551457269,True
+gendbs_407,opposingCurrent,,,50.0,5mbsl,0.5,135.0,7.0,12.0,45.0,300.0,0.2953431785371885,0.0671294652829113,True
+gendbs_408,opposingCurrent,,,50.0,5mbsl,0.5,135.0,7.0,12.0,90.0,300.0,0.27616137954167286,0.06708615238872895,True
+gendbs_701,dropper,dropper diameter +1 SD,gendbs_015,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,0.4244422419149574,0.0996355208714439,True
+gendbs_702,dropper,dropper diameter -1 SD,gendbs_015,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,0.14406973471732254,0.027955681601787852,True
+gendbs_703,dropper,dropper weight maximum,gendbs_015,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,-0.9442355520232981,-1.743526366513437,True
+gendbs_704,dropper,dropper weight minimum,gendbs_015,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,0.26330499329396684,0.04319566245893913,True

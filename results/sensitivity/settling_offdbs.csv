@@ -1,0 +1,10 @@
+runId,series,variant,derivedFrom,waterDepth,submergence,currentSpeed,currentDirection,waveHeight,wavePeriod,waveDirection,endTime,meanChange,maxChange,settled
+offdbs_201,timestep,maxTimeStep 0.1 s,offdbs_013,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,0.37068119417460466,0.04582096949445891,True
+offdbs_301,segmentLength,all rope segments halved,offdbs_013,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,0.4067284860300724,0.005518736313891992,True
+offdbs_302,segmentLength,dropper segments halved,offdbs_013,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,0.40487870256089575,0.006008111767208391,True
+offdbs_401,opposingCurrent,,,50.0,5mbsl,0.5,135.0,7.0,12.0,45.0,600.0,0.007140712978692676,0.0025407351477158002,True
+offdbs_402,opposingCurrent,,,50.0,5mbsl,0.5,135.0,7.0,12.0,90.0,600.0,-0.15015317777604675,-0.23398648494062924,True
+offdbs_701,dropper,dropper diameter +1 SD,offdbs_013,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,0.34698559303349974,-0.09447212269986238,True
+offdbs_702,dropper,dropper diameter -1 SD,offdbs_013,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,0.30642083352476757,0.08991678026266658,True
+offdbs_703,dropper,dropper weight maximum,offdbs_013,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,0.0827793278709299,-0.0336569132242448,True
+offdbs_704,dropper,dropper weight minimum,offdbs_013,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,0.2518985835077592,0.05003781456387468,True

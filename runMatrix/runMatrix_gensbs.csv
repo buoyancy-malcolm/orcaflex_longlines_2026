@@ -193,7 +193,7 @@ gensbs_605,scope,scope 4:1,25.0,surface,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,ge
 gensbs_606,scope,scope 5:1,25.0,surface,0.5,90.0,7.0,12.0,90.0,300.0,base.yml,gensbs_024,singleReRun_24_surface_50.0cms90.0deg_7.0m12.0s_90.0deg
 gensbs_301,segmentLength,all rope segments halved,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_segAll0.5
 gensbs_302,segmentLength,dropper segments halved,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_segDroppers0.5
-gensbs_201,timestep,maxTimeStep 0.05. s,25.0,surface,0.5,0.0,3.0,7.5,90.0,600.0,base.yml,gensbs_005,singleReRun_5_surface_50.0cms0.0deg_3.0m7.5s_90.0deg_dtmax0.05
-gensbs_202,timestep,maxTimeStep 0.1. s,25.0,surface,0.5,0.0,3.0,7.5,90.0,600.0,base.yml,gensbs_005,singleReRun_5_surface_50.0cms0.0deg_3.0m7.5s_90.0deg_dtmax0.1
-gensbs_203,timestep,maxTimeStep 0.05. s,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dtmax0.05
-gensbs_204,timestep,maxTimeStep 0.1. s,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dtmax0.1
+gensbs_201,timestep,maxTimeStep 0.05 s,25.0,surface,0.5,0.0,3.0,7.5,90.0,600.0,base.yml,gensbs_005,singleReRun_5_surface_50.0cms0.0deg_3.0m7.5s_90.0deg_dtmax0.05
+gensbs_202,timestep,maxTimeStep 0.1 s,25.0,surface,0.5,0.0,3.0,7.5,90.0,600.0,base.yml,gensbs_005,singleReRun_5_surface_50.0cms0.0deg_3.0m7.5s_90.0deg_dtmax0.1
+gensbs_203,timestep,maxTimeStep 0.05 s,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dtmax0.05
+gensbs_204,timestep,maxTimeStep 0.1 s,25.0,surface,0.5,0.0,7.0,12.0,0.0,300.0,base.yml,gensbs_006,singleReRun_6_surface_50.0cms0.0deg_7.0m12.0s_0.0deg_dtmax0.1

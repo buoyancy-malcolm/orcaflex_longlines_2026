@@ -55,4 +55,4 @@ offdbs_401,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,45.0,600.0,base.yml,,c
 offdbs_402,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,90.0,600.0,base.yml,,cartoidOpp135_2_5mbsl_50.0cms135.0deg_7.0m12.0s_90.0deg
 offdbs_301,segmentLength,all rope segments halved,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_segAll0.5
 offdbs_302,segmentLength,dropper segments halved,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_segDroppers0.5
-offdbs_201,timestep,maxTimeStep 0.1. s,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_dtmax0.1
+offdbs_201,timestep,maxTimeStep 0.1 s,35.0,10mbsl,0.5,45.0,7.0,12.0,0.0,300.0,base.yml,offdbs_013,cartoidExtraRun_4_10mbsl_50.0cms45.0deg_7.0m12.0s_0.0deg_dtmax0.1

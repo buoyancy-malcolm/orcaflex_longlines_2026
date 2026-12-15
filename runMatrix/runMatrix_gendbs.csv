@@ -157,5 +157,5 @@ gendbs_407,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,45.0,300.0,base_5mbsl_
 gendbs_408,opposingCurrent,,50.0,5mbsl,0.5,135.0,7.0,12.0,90.0,300.0,base_5mbsl_10mbsl.yml,,doubleOpp135_2_5mbsl_50.0cms135.0deg_7.0m12.0s_90.0deg
 gendbs_301,segmentLength,all rope segments halved,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gendbs_015,doubleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg_segAll0.5
 gendbs_302,segmentLength,dropper segments halved,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gendbs_015,doubleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg_segDroppers0.5
-gendbs_201,timestep,maxTimeStep 0.05. s,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gendbs_015,doubleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg_dtmax0.05
-gendbs_202,timestep,maxTimeStep 0.1. s,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gendbs_015,doubleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg_dtmax0.1
+gendbs_201,timestep,maxTimeStep 0.05 s,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gendbs_015,doubleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg_dtmax0.05
+gendbs_202,timestep,maxTimeStep 0.1 s,25.0,surface,0.5,45.0,7.0,12.0,45.0,300.0,base.yml,gendbs_015,doubleReRun_15_surface_50.0cms45.0deg_7.0m12.0s_45.0deg_dtmax0.1
