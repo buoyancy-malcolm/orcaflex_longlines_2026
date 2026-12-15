@@ -52,7 +52,7 @@ PANELS = [('maxTensionWarp1', 'Max. tension (te-f)', 0.0, 13.0, [4, 8, 12], 'lea
           ('maxTensionWarp2', 'Max. tension (te-f)', 0.0, 13.0, [4, 8, 12], 'trailing')]
 TITLES = ['(i) Leading warp', '(ii) Trailing warp']
 X1, X2 = 0.065, 0.545
-YS = [0.700, 0.410, 0.120]
+YS = [0.684, 0.400, 0.116]
 W, H = 0.356, 0.228
 
 
@@ -187,12 +187,14 @@ def main():
             fig.text((X1 if c == 0 else X2) + W + 0.04, YS[r] + H, TITLES[c], fontsize=9, color=INK,
                      ha='right', va='top', gid=f'panel_c{cd:.0f}_{tag}')
         top = YS[r] + H + 0.032
-        fig.text(0.004, top, 'ABC'[r], fontsize=11, fontweight='bold', color=INK, ha='left', va='bottom',
+        fig.text(0.004, top, 'ABC'[r], fontsize=10, fontweight='bold', color=INK, ha='left', va='bottom',
                  gid=f'panel_c{cd:.0f}')
         speed = data['gensbs'].currentSpeed.iloc[0] * 100
-        fig.text(0.045, top, f'Current speed: {speed:g} cm·s$^{{-1}}$  |  Current direction {cd:.0f}°', fontsize=9.5,
+        fig.text(0.045, top, f'Current speed: {speed:g} cm·s$^{{-1}}$  |  Current direction {cd:.0f}°', fontsize=9,
                  fontweight='bold', color=INK, ha='left', va='bottom', gid=f'rowlabel_c{cd:.0f}')
 
+    fig.text(0.5, 0.993, 'Maximum warp tension of the Gen-Sbs and Gen-Dbs in different wave and current directions',
+             fontsize=10, color=INK, ha='center', va='top', gid='title')
     conventionKey(fig, [0.03, 0.008, 0.16, 0.10])
     lax = fig.add_axes([0.43, 0.010, 0.56, 0.095])
     lax.set_gid('legend')
