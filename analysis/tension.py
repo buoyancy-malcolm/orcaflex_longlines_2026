@@ -18,6 +18,11 @@ def windowLength(wavePeriod):
     return WINDOW if wavePeriod == 0 else np.floor(WINDOW / wavePeriod) * wavePeriod
 
 
+def wavePeriodOf(model):
+    env = model.environment
+    return env.WavePeriod if env.WaveHeight > 0 else 0.0
+
+
 def tensions(model, end, wavePeriod):
     period = orca.SpecifiedPeriod(end - windowLength(wavePeriod), end)
     result = {}

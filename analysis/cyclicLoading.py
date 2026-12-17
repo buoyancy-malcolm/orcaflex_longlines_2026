@@ -1,7 +1,7 @@
 """Cyclic warp loading (Part 2).
 
-Effective tension at End B of each warp over the last 50% of the dynamic stage (t >= 0), at the
-full log interval. Rainflow cycle counting (ASTM E1049-85), a relative damage rate
+Effective tension at End B of each warp over the final 100 s trimmed to whole wave periods (the
+tension window, 96 s for the 12 s wave), at the full log interval. Rainflow cycle counting (ASTM E1049-85), a relative damage rate
 sum(n * (range / MBL)^m) / duration for m = 3, 5 and 13.46, the damage-equivalent range at
 m = 13.46, and slack (tension below 100 kgf) and slack-to-taut events.
 The governing warp is the one with the larger damage at m = 13.46.
@@ -12,6 +12,7 @@ from multiprocessing import Pool
 
 import OrcFxAPI as orca
 from common import DESIGNS, NUM_PROCESSES, simFiles, loadSim, getWarps, saveResults
+from tension import windowLength, wavePeriodOf
 
 # ====== CONFIGURATION ======
 SN_EXPONENTS = (3, 5, 13.46)
@@ -108,8 +109,7 @@ def processSimulation(sim_file):
     ts1 = np.asarray(warp1.TimeHistory('Effective Tension', orca.pnWholeSimulation, orca.oeEndB))
     ts2 = np.asarray(warp2.TimeHistory('Effective Tension', orca.pnWholeSimulation, orca.oeEndB))
 
-    dynamic = np.flatnonzero(times >= -1e-6)
-    idx = dynamic[int(len(dynamic) * 0.5):]
+    idx = np.flatnonzero(times >= times[-1] - windowLength(wavePeriodOf(model)) - 1e-6)
     duration = float(times[idx][-1] - times[idx][0])
     dt = float(np.median(np.diff(times)))
     result['windowDuration_s'] = duration

@@ -14,15 +14,16 @@ from common import REPO, DESIGNS, NUM_PROCESSES, SIM_DIR, runMatrix, loadSim, ge
 from sweptVolume import ALPHA, STATIC_MOTION_TOL, PLANARITY_TOL, backbonePoints, principalExtents, alphaVolume
 from cyclicLoading import M_REFERENCE, rainflow
 
-PLANAR_M3 = 20.0   # alpha volumes below this are numerical noise on a planar cloud
+PLANAR_M3 = 25.0   # alpha volumes below this are numerical noise on a planar cloud
 
-# (label, alpha, points along the backbone, sample interval s)
-VOLUME_VARIANTS = [('base', ALPHA, 100, 0.25),
-                   ('alpha0.05', 0.05, 100, 0.25), ('alpha0.2', 0.2, 100, 0.25),
-                   ('points50', ALPHA, 50, 0.25), ('points200', ALPHA, 200, 0.25),
-                   ('dt0.5', ALPHA, 100, 0.5), ('dt1.0', ALPHA, 100, 1.0)]
-# (label, fraction of the dynamic stage used, taken from its end)
-RANGE_VARIANTS = [('base', 0.5), ('last25', 0.25), ('wholeDynamic', 1.0)]
+# (label, alpha, points along the backbone, sample interval s, wave periods in the final window)
+VOLUME_VARIANTS = [('base', ALPHA, 100, 0.25, 8),
+                   ('alpha0.05', 0.05, 100, 0.25, 8), ('alpha0.2', 0.2, 100, 0.25, 8),
+                   ('points50', ALPHA, 50, 0.25, 8), ('points200', ALPHA, 200, 0.25, 8),
+                   ('dt0.5', ALPHA, 100, 0.5, 8), ('dt1.0', ALPHA, 100, 1.0, 8),
+                   ('periods4', ALPHA, 100, 0.25, 4), ('periods16', ALPHA, 100, 0.25, 16)]
+# (label, wave periods in the final window); 8 periods = the 96 s tension window
+RANGE_VARIANTS = [('base', 8), ('periods4', 4), ('periods16', 16)]
 
 
 def stormRuns():
@@ -59,14 +60,14 @@ def processRun(job):
     model = loadSim(os.path.join(SIM_DIR, design, f'{runId}.sim'))
     times = np.asarray(model.SampleTimes(orca.pnWholeSimulation))
     dt = times[1] - times[0]
-    dynamic = np.flatnonzero(times >= -1e-6)
+    period = model.environment.WavePeriod
     rows = []
 
     backbone = model['NBB1']
     length = np.sum(backbone.Length)
-    for label, alpha, n, interval in VOLUME_VARIANTS:
-        window = dynamic[int(len(dynamic) * 0.5):]
-        idx = window[::max(1, int(round(interval / dt)))]
+    for label, alpha, n, interval, periods in VOLUME_VARIANTS:
+        idx = np.flatnonzero(times >= times[-1] - periods * period - 1e-6)
+        idx = idx[::-1][::max(1, int(round(interval / dt)))][::-1]
         spacing = 268.45 / (n - 1)
         tracks = backbonePoints(backbone, np.arange(0, length + spacing, spacing), idx)
         rows.append(dict(runId=runId, design=design, metric='sweptVolume', variant=label,
@@ -74,8 +75,8 @@ def processRun(job):
 
     ts = [np.asarray(w.TimeHistory('Effective Tension', orca.pnWholeSimulation, orca.oeEndB))
           for w in getWarps(model)]
-    for label, frac in RANGE_VARIANTS:
-        idx = dynamic[int(len(dynamic) * (1.0 - frac)):]
+    for label, periods in RANGE_VARIANTS:
+        idx = np.flatnonzero(times >= times[-1] - periods * period - 1e-6)
         (d1, e1), (d2, e2) = eqRange(ts[0][idx]), eqRange(ts[1][idx])
         rows.append(dict(runId=runId, design=design, metric='eqRange', variant=label,
                          value=(e1 if d1 >= d2 else e2) / 1000))

@@ -1,7 +1,7 @@
 """Swept volume of the backbone (Part 2).
 
-Backbone positions at 100 points along its length, every 0.25 s over the last 50% of the dynamic
-stage, form a point cloud. The swept volume is the volume of its alpha shape (alpha = 0.1),
+Backbone positions at 100 points along its length, every 0.25 s over the final 100 s trimmed to
+whole wave periods (the tension window, 96 s for the 12 s wave), form a point cloud. The swept volume is the volume of its alpha shape (alpha = 0.1),
 summed over the Delaunay tetrahedra with circumradius below 1/alpha.
 A run whose backbone does not move (no waves) or moves in one plane has zero swept volume.
 Writes results/sweptVolume_<design>.csv."""
@@ -12,6 +12,7 @@ from scipy.spatial import Delaunay
 
 import OrcFxAPI as orca
 from common import DESIGNS, NUM_PROCESSES, simFiles, loadSim, saveResults
+from tension import windowLength, wavePeriodOf
 
 # ====== CONFIGURATION ======
 ALPHA = 0.1
@@ -22,13 +23,10 @@ PLANARITY_TOL = 1e-4            # smallest / largest principal extent below this
 # ===========================
 
 
-def analysisSamples(times):
-    """Indices of the subsampled times in the last 50% of the dynamic stage (t >= 0)."""
-    idx = np.arange(len(times))
-    skip = max(1, int(SAMPLE_INTERVAL / (times[1] - times[0])))
-    idx = idx[::skip]
-    dynamic = idx[times[idx] >= -1e-6]
-    return dynamic[int(len(dynamic) * 0.5):]
+def analysisSamples(times, length):
+    """Indices of the subsampled times in the final `length` seconds of the run."""
+    idx = np.arange(len(times))[::-1][::max(1, int(round(SAMPLE_INTERVAL / (times[1] - times[0]))))][::-1]
+    return idx[times[idx] >= times[-1] - length - 1e-6]
 
 
 def backbonePoints(backbone, bxx, idx):
@@ -71,7 +69,7 @@ def processSimulation(sim_file):
     result = {'runId': os.path.basename(sim_file)[:-4]}
     model = loadSim(sim_file)
     times = np.asarray(model.SampleTimes(orca.pnWholeSimulation))
-    idx = analysisSamples(times)
+    idx = analysisSamples(times, windowLength(wavePeriodOf(model)))
     backbone = model['NBB1']
     length = np.sum(backbone.Length)
     tracks = backbonePoints(backbone, np.arange(0, length + BXX_SPACING, BXX_SPACING), idx)
