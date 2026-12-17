@@ -3,7 +3,7 @@ Planar runs (no swept volume) cannot be shown on a log axis and are left out."""
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter, LogLocator
-from common import load, storm, save, strip, design_names, direction_legend, SUBS, INK2, MM
+from common import load, storm, save, strip, designNames, directionLegend, SUBS, INK2, MM
 
 SUBLAB = {'5mbsl': '5 mbsl', '10mbsl': '10 mbsl'}
 
@@ -23,8 +23,8 @@ def main():
     ax.yaxis.set_major_locator(LogLocator(base=10, subs=(1, 2, 5), numticks=12))
     ax.yaxis.set_minor_formatter(FuncFormatter(lambda v, _: ''))
     ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f'{v:,.0f}'))
-    design_names(ax, SUBS, -0.175)
-    direction_legend(fig)
+    designNames(ax, SUBS, -0.175)
+    directionLegend(fig)
     fig.subplots_adjust(left=0.115, right=0.988, top=0.965, bottom=0.235)
     save(fig, 'fig07_sweptVolume')
 

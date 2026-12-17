@@ -1,17 +1,19 @@
 import os
+import numpy as np
 import pandas as pd
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
+import matplotlib.patheffects as pe
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(HERE, '..', '..', 'results')
 OUT = os.path.join(HERE, 'output')
 
-# A run sweeping less than this is treated as planar (zero swept volume). The runs below it are the
-# Gen-Dbs runs with current and waves aligned along the backbone (5.7-7.8 m3); the next smallest
-# run in the storm set sweeps 47 m3. The results tables keep the measured volumes.
-PLANAR_M3 = 20.0
+# A run sweeping less than this is treated as planar (zero swept volume): alpha volumes this small are
+# numerical noise on a near-planar cloud. The results tables keep the measured volumes.
+PLANAR_M3 = 25.0
 
 # The storm set: 7 m / 12 s waves, 0.5 m/s current, submerged 5 and 10 m, 35 and 50 m water depth
 WATER_DEPTHS = [35.0, 50.0]
@@ -21,7 +23,12 @@ SUBS = ['5mbsl', '10mbsl']
 
 DESIGNS = {'gensbs': 'Gen-Sbs', 'gendbs': 'Gen-Dbs', 'offsbs': 'Off-Sbs', 'offdbs': 'Off-Dbs'}
 ORDER = ['Gen-Sbs', 'Off-Sbs', 'Gen-Dbs', 'Off-Dbs']
-COLOUR = {'Gen-Sbs': '#FF8C00', 'Off-Sbs': '#1E90FF', 'Gen-Dbs': '#22B14C', 'Off-Dbs': '#BA55D3'}
+# Okabe-Ito, as plotting/part1/okabeItoPalette.m (P.design) but with black for Off-Dbs: orange and vermillion
+# are hard to tell apart with protanopia or deuteranopia
+COLOUR = {'Gen-Sbs': '#E69F00', 'Gen-Dbs': '#009E73', 'Off-Sbs': '#0072B2', 'Off-Dbs': '#000000'}
+# white edge keeps the median bars visible over black markers
+HALO = [pe.Stroke(linewidth=3.2, foreground='white'), pe.Normal()]
+MARK = {'Gen-Sbs': '^', 'Gen-Dbs': '^', 'Off-Sbs': 's', 'Off-Dbs': 's'}
 INK, INK2, GRID = '#0b0b0b', '#52514e', '#d8d8d4'
 MM = 1 / 25.4
 
@@ -61,6 +68,12 @@ def storm(df, depths=WATER_DEPTHS, subs=SUBS):
     return w
 
 
+def panelLabel(fig, ax, letter, dy=0.012):
+    """Bold panel letter at the left edge of the figure, level with the top of ax."""
+    fig.text(0.004, ax.get_position().y1 + dy, letter, fontsize=11, fontweight='bold', color=INK,
+             ha='left', va='bottom')
+
+
 def save(fig, name, svg=False):
     os.makedirs(OUT, exist_ok=True)
     stem = os.path.join(OUT, name)
@@ -73,7 +86,7 @@ def save(fig, name, svg=False):
 # ---- strip plots (Figs 7-9): design groups on x, two levels of one factor within each group
 CDIRS = [0.0, 45.0, 90.0]
 CMARK = {0.0: 'o', 45.0: '^', 90.0: 's'}
-CLAB = {cd: f'{cd:.0f}\u00b0 current direction' for cd in CDIRS}
+CLAB = {cd: f'{cd:.0f}° current direction' for cd in CDIRS}
 
 
 def positions(levels):
@@ -82,7 +95,6 @@ def positions(levels):
 
 def strip(ax, w, col, pair_col, levels, lab, rng):
     """Markers per current direction (filled = first level), group medians and the band spanning them."""
-    import numpy as np
     pos, meds = positions(levels), {}
     for d in ORDER:
         for lv in levels:
@@ -97,7 +109,7 @@ def strip(ax, w, col, pair_col, levels, lab, rng):
                     ax.scatter(x, gg[col], s=26, marker=CMARK[cd], facecolors=c if lv == levels[0] else 'none',
                                edgecolors=c, linewidths=0.9, alpha=.9, zorder=3)
             meds[(d, lv)] = m = float(np.median(g[col]))
-            ax.plot([x0 - .15, x0 + .15], [m, m], color=INK, lw=1.7, zorder=5, solid_capstyle='butt')
+            ax.plot([x0 - .15, x0 + .15], [m, m], color=INK, lw=1.7, zorder=5, solid_capstyle='butt', path_effects=HALO)
     ax.axhspan(min(meds.values()), max(meds.values()), color=GRID, alpha=.5, zorder=0)
     for i in range(len(ORDER) - 1):
         ax.axvline(i + .5, color=GRID, lw=0.7, zorder=0)
@@ -112,17 +124,15 @@ def strip(ax, w, col, pair_col, levels, lab, rng):
     return meds
 
 
-def design_names(ax, levels, y):
-    import numpy as np
+def designNames(ax, levels, y):
     pos = positions(levels)
     for d in ORDER:
         ax.text(np.mean([pos[(d, lv)] for lv in levels]), y, d, transform=ax.get_xaxis_transform(),
                 fontsize=8.5, color=INK, ha='center', va='top', clip_on=False)
 
 
-def direction_legend(fig):
-    from matplotlib.lines import Line2D
+def directionLegend(fig):
     h = [Line2D([], [], ls='none', marker=CMARK[cd], mfc=INK2, mec='none', ms=8, label=CLAB[cd]) for cd in CDIRS]
-    h += [Line2D([], [], color=INK, lw=1.7, label='Median of all current/wave pairs')]
+    h += [Line2D([], [], color=INK, lw=1.7, path_effects=HALO, label='Median of all current/wave pairs')]
     fig.legend(handles=h, frameon=False, fontsize=7.2, ncol=4, loc='lower center', bbox_to_anchor=(0.5, 0.005),
                handletextpad=.4, columnspacing=1.6, labelspacing=.35)

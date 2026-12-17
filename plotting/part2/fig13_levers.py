@@ -1,14 +1,16 @@
-"""Fig 13 and Table 2: median % change in peak tension, swept volume and cyclic range when one lever is changed.
-Each value is the median ratio over pairs of storm-set runs matched on every other factor. The backbone lever
-pairs Gen-Sbs with Gen-Dbs. Planar runs are left out of the volume comparison only."""
+"""Fig 13 and the pair counts of Table 3: median % change in peak tension, swept volume and cyclic range
+when one lever is changed. Each value is the median ratio over pairs of storm-set runs matched on every
+other factor. The backbone lever pairs Gen-Sbs with Gen-Dbs. Planar runs are left out of the volume
+comparison only."""
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from common import load, storm, save, INK, INK2, GRID, MM
 
-METRICS = [('peak', 'Peak warp tension', '#2E2E2E'),
-           ('sweptVolume', 'Swept volume', '#0F7F8C'),
-           ('range', 'Cyclic tension range', '#C8385A')]
+# grey, Okabe-Ito blue and vermillion
+METRICS = [('peak', 'Peak warp tension', '#4D4D4D'),
+           ('sweptVolume', 'Swept volume', '#0072B2'),
+           ('range', 'Cyclic tension range', '#D55E00')]
 FACTORS = ['design', 'waterDepth', 'currentSpeed', 'currentDirection',
            'waveHeight', 'wavePeriod', 'waveDirection', 'submergence']
 LEVERS = [('waterDepth', 35.0, 50.0, 'Water depth  35 → 50 m'),

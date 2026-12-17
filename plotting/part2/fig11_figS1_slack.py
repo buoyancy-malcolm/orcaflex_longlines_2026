@@ -5,11 +5,11 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
-from common import load, storm, save, ORDER, COLOUR, CDIRS, INK, INK2, GRID, MM
+from common import load, storm, save, ORDER, COLOUR, MARK, CDIRS, INK, INK2, GRID, MM
 
 SLACK_KGF = 100.0                                   # threshold used by the cyclic-loading analysis
 DIRLAB = ['0°', '45°', '90°']
-SEQ = LinearSegmentedColormap.from_list('occ', ['#f7f7f5', '#12506e'])
+SEQ = LinearSegmentedColormap.from_list('occ', ['#f7f7f5', '#0072B2', '#003B5C'])   # through Okabe-Ito blue
 
 
 def occurrence(df, threshold):
@@ -55,7 +55,8 @@ def figS1(df):
     for d in ORDER:
         g = p[p.design == d]
         if len(g):
-            ax.scatter(g.tautT, g.slackT, s=24, facecolors=COLOUR[d], edgecolors='none', alpha=.65, zorder=3, label=d)
+            ax.scatter(g.tautT, g.slackT, s=24, marker=MARK[d], facecolors=COLOUR[d], edgecolors='none', alpha=.65,
+                       zorder=3, label=d)
     ax.set_xlim(0, hi)
     ax.set_ylim(0, hi)
     ax.set_xlabel('Peak tension, taut warp (te-f)', fontsize=8.5, color=INK2)

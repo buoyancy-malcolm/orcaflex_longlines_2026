@@ -3,9 +3,8 @@ Faint markers are runs; large markers are design medians with interquartile bars
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.ticker import FuncFormatter, LogLocator
-from common import load, storm, save, ORDER, COLOUR, INK, INK2, GRID, MM
+from common import load, storm, save, ORDER, COLOUR, MARK, INK, INK2, GRID, MM
 
-MARK = {'Gen-Sbs': '^', 'Gen-Dbs': '^', 'Off-Sbs': 's', 'Off-Dbs': 's'}
 TITLE = 'Cyclic loading versus sea-space efficiency of four longline systems submerged at 5 mbsl in 50 m deep water'
 QUAD = {(0, 1): 'COMPACT, HIGH CYCLIC LOADING', (1, 1): 'SPACE INTENSIVE, HIGH CYCLIC LOADING',
         (0, 0): 'COMPACT, LOW CYCLIC LOADING', (1, 0): 'SPACE INTENSIVE, LOW CYCLIC LOADING'}

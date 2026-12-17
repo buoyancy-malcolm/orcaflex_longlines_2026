@@ -2,7 +2,8 @@
 Fig 8 pairs submergence (5 | 10 mbsl) at 50 m; Fig 9 pairs water depth (35 | 50 m) at 5 mbsl."""
 import numpy as np
 import matplotlib.pyplot as plt
-from common import load, storm, save, strip, design_names, direction_legend, ORDER, SUBS, WATER_DEPTHS, INK, INK2, MM
+from common import (load, storm, save, strip, designNames, directionLegend, panelLabel, ORDER, SUBS, WATER_DEPTHS,
+                    INK, INK2, MM)
 
 PANELS = [('peak', 'peak warp tension', 'Max. warp tension (te-f)'),
           ('range', 'cyclic loading', 'Cyclic tension range (te-f)')]
@@ -24,10 +25,12 @@ def build(w, V):
         meds[col] = strip(ax, sub, col, V['pair'], V['levels'], V['lab'], rng)
         ax.set_ylim(0, sub[col].max() * 1.16)
         ax.set_ylabel(ylab, fontsize=8.5, color=INK2)
-        ax.set_title(f'{"AB"[r]}   Effect of {V["head"]} on {metric}', loc='left', fontsize=9.5, color=INK, pad=6)
-    design_names(axes[1], V['levels'], -0.185)
-    direction_legend(fig)
+        ax.set_title(f'Effect of {V["head"]} on {metric}', loc='left', fontsize=9.5, color=INK, pad=6)
+    designNames(axes[1], V['levels'], -0.185)
+    directionLegend(fig)
     fig.subplots_adjust(left=0.098, right=0.988, top=0.945, bottom=0.152, hspace=0.40)
+    for r, ax in enumerate(axes):
+        panelLabel(fig, ax, 'AB'[r], dy=0.014)
     save(fig, V['name'])
 
     print(f"\n{V['name']}: {len(sub)} runs; medians (te-f)")
