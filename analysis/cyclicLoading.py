@@ -2,8 +2,8 @@
 
 Effective tension at End B of each warp over the final 100 s trimmed to whole wave periods (the
 tension window, 96 s for the 12 s wave), at the full log interval. Rainflow cycle counting (ASTM E1049-85), a relative damage rate
-sum(n * (range / MBL)^m) / duration for m = 3, 5 and 13.46, the damage-equivalent range at
-m = 13.46, and slack (tension below 100 kgf) and slack-to-taut events.
+sum(n * (range / MBL)^m) / duration for m = 3, 5 and 13.46, the cyclic tension range at m = 13.46
+(the constant range that, once per wave, gives the same damage sum), and slack (tension below 100 kgf) and slack-to-taut events.
 The governing warp is the one with the larger damage at m = 13.46.
 Writes results/cyclicLoading_<design>.csv."""
 import os
@@ -56,7 +56,7 @@ def rainflow(x):
     return np.array(cycles) if cycles else np.empty((0, 3))
 
 
-def cyclicMetrics(ts, duration, dt, w):
+def cyclicMetrics(ts, duration, dt, w, period):
     out = {}
     peak = float(ts.max())
     out[f'max{w}'] = peak
@@ -81,7 +81,8 @@ def cyclicMetrics(ts, duration, dt, w):
         out[f'maxRangePctMBL{w}'] = 100.0 * float(rng.max()) / MBL_KGF
         for m in SN_EXPONENTS:
             out[f'damage_m{m}{w}'] = float((cnt * (rng / MBL_KGF) ** m).sum() / duration)
-        eq = float(((cnt * rng ** M_REFERENCE).sum() / cnt.sum()) ** (1.0 / M_REFERENCE))
+        nWaves = duration / period if period > 0 else cnt.sum()
+        eq = float(((cnt * rng ** M_REFERENCE).sum() / nWaves) ** (1.0 / M_REFERENCE))
         out[f'eqRange{w}'] = eq
         out[f'eqRangePctMBL{w}'] = 100.0 * eq / MBL_KGF
         out[f'rangeOverPeak{w}'] = eq / peak if peak > 0 else np.nan
@@ -116,8 +117,9 @@ def processSimulation(sim_file):
     result['nSamples'] = len(idx)
     result['sampleInterval_s'] = dt
     result['samplesPerWavePeriod'] = model.environment.WavePeriod / dt
-    result.update(cyclicMetrics(ts1[idx], duration, dt, 'Warp1'))
-    result.update(cyclicMetrics(ts2[idx], duration, dt, 'Warp2'))
+    period = wavePeriodOf(model)
+    result.update(cyclicMetrics(ts1[idx], duration, dt, 'Warp1', period))
+    result.update(cyclicMetrics(ts2[idx], duration, dt, 'Warp2', period))
 
     m = M_REFERENCE
     gov = 'Warp1' if result[f'damage_m{m}Warp1'] >= result[f'damage_m{m}Warp2'] else 'Warp2'

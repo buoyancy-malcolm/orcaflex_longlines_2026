@@ -46,13 +46,13 @@ def volume(tracks, alpha):
     return v if v >= PLANAR_M3 else 0.0
 
 
-def eqRange(ts):
+def eqRange(ts, nWaves):
     cyc = rainflow(ts)
     if len(cyc) == 0:
         return 0.0, 0.0
     rng, cnt = cyc[:, 0], cyc[:, 2]
     s = float((cnt * rng ** M_REFERENCE).sum())
-    return s, (s / cnt.sum()) ** (1.0 / M_REFERENCE)
+    return s, (s / nWaves) ** (1.0 / M_REFERENCE)
 
 
 def processRun(job):
@@ -77,7 +77,7 @@ def processRun(job):
           for w in getWarps(model)]
     for label, periods in RANGE_VARIANTS:
         idx = np.flatnonzero(times >= times[-1] - periods * period - 1e-6)
-        (d1, e1), (d2, e2) = eqRange(ts[0][idx]), eqRange(ts[1][idx])
+        (d1, e1), (d2, e2) = eqRange(ts[0][idx], periods), eqRange(ts[1][idx], periods)
         rows.append(dict(runId=runId, design=design, metric='eqRange', variant=label,
                          value=(e1 if d1 >= d2 else e2) / 1000))
     print(runId, flush=True)
