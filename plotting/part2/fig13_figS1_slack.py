@@ -1,4 +1,4 @@
-"""Fig 11: percentage of storm-set runs in which a terminal warp goes slack, by current and wave direction.
+"""Fig 13: percentage of storm-set runs in which a terminal warp goes slack, by current and wave direction.
 Fig S1: peak tension of the slack warp against its taut partner, for every run with a slack warp.
 Also prints how the occurrence changes with the slack threshold."""
 import numpy as np
@@ -18,7 +18,7 @@ def occurrence(df, threshold):
                                               values='slack', aggfunc='mean') * 100
 
 
-def fig11(df):
+def fig13(df):
     occ = occurrence(df, SLACK_KGF).reindex(index=CDIRS, columns=CDIRS).values
     cnt = df.pivot_table(index='currentDirection', columns='waveDirection', values='runId', aggfunc='count').values
     fig, ax = plt.subplots(figsize=(90 * MM, 82 * MM))
@@ -40,7 +40,7 @@ def fig11(df):
     ax.grid(which='minor', color='white', lw=1.6)
     ax.tick_params(which='minor', length=0)
     fig.subplots_adjust(left=0.155, right=0.975, top=0.965, bottom=0.135)
-    save(fig, 'fig11_slackOccurrence')
+    save(fig, 'fig13_slackOccurrence')
     return occ
 
 
@@ -80,7 +80,7 @@ def main():
     assert (any_slack == (df[['minWarp1', 'minWarp2']].min(axis=1) < SLACK_KGF)).all()
     print(f'{len(df)} runs, {int(any_slack.sum())} with a slack warp ({100 * any_slack.mean():.1f}%); '
           f'warp 1 slack in {int((df.fracSlackWarp1 > 0).sum())} runs, warp 2 in {int((df.fracSlackWarp2 > 0).sum())}')
-    occ = fig11(df)
+    occ = fig13(df)
     print(pd.DataFrame(occ, index=DIRLAB, columns=DIRLAB).round(0).to_string())
     frac = df.loc[any_slack, ['fracSlackWarp1', 'fracSlackWarp2']].max(axis=1)
     print(f'time slack when it occurs: median {100 * frac.median():.0f}% of the window')

@@ -1,4 +1,4 @@
-"""Fig 10: swept volume (left, log radius) and cyclic tension range (right) against wave direction,
+"""Fig 11: swept volume (left, log radius) and cyclic tension range (right) against wave direction,
 one row per current direction; 50 m, 5 mbsl, storm set. Planar runs are left out of both columns
 so that both show the same runs."""
 import numpy as np
@@ -74,7 +74,7 @@ def main():
     lax.legend(handles=[Line2D([], [], ls='none', marker=MARK[d], mfc=COLOUR[d], mec=COLOUR[d], ms=6, label=d)
                         for d in ORDER], loc='center', fontsize=7.2, frameon=False, ncol=4, columnspacing=2.2,
                handlelength=1.0, handletextpad=0.3)
-    save(fig, 'fig10_polarOrientation', svg=True)
+    save(fig, 'fig11_polarOrientation', svg=True)
 
     print('\nmedian by direction pair (all designs):')
     print(w.groupby(['currentDirection', 'waveDirection'])[['sweptVolume', 'range', 'peak']].median().round(2).to_string())

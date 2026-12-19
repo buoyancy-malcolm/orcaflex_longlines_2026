@@ -1,4 +1,4 @@
-"""Fig 7: swept volume of the four designs at 50 m, submerged 5 and 10 m, storm set (log scale).
+"""Fig 8: swept volume of the four designs at 50 m, submerged 5 and 10 m, storm set (log scale).
 Planar runs (no swept volume) cannot be shown on a log axis and are left out."""
 import numpy as np
 import matplotlib.pyplot as plt
@@ -26,7 +26,7 @@ def main():
     designNames(ax, SUBS, -0.175)
     directionLegend(fig)
     fig.subplots_adjust(left=0.115, right=0.988, top=0.965, bottom=0.235)
-    save(fig, 'fig07_sweptVolume')
+    save(fig, 'fig08_sweptVolume')
 
     sb, db = w[w.design.str.endswith('Sbs')], w[w.design.str.endswith('Dbs')]
     print('\nmedian swept volume (m3) by design and submergence:')

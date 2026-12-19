@@ -23,10 +23,10 @@ SUBS = ['5mbsl', '10mbsl']
 
 DESIGNS = {'gensbs': 'Gen-Sbs', 'gendbs': 'Gen-Dbs', 'offsbs': 'Off-Sbs', 'offdbs': 'Off-Dbs'}
 ORDER = ['Gen-Sbs', 'Off-Sbs', 'Gen-Dbs', 'Off-Dbs']
-# Okabe-Ito, as plotting/part1/okabeItoPalette.m (P.design) but with black for Off-Dbs: orange and vermillion
-# are hard to tell apart with protanopia or deuteranopia
-COLOUR = {'Gen-Sbs': '#E69F00', 'Gen-Dbs': '#009E73', 'Off-Sbs': '#0072B2', 'Off-Dbs': '#000000'}
-# white edge keeps the median bars visible over black markers
+# Okabe-Ito, as plotting/part1/okabeItoPalette.m (P.design); the marker shapes separate the orange and vermillion
+# designs, which are hard to tell apart with protanopia or deuteranopia
+COLOUR = {'Gen-Sbs': '#E69F00', 'Gen-Dbs': '#009E73', 'Off-Sbs': '#0072B2', 'Off-Dbs': '#D55E00'}
+# white edge keeps the median bars visible over the markers
 HALO = [pe.Stroke(linewidth=3.2, foreground='white'), pe.Normal()]
 MARK = {'Gen-Sbs': '^', 'Gen-Dbs': '^', 'Off-Sbs': 's', 'Off-Dbs': 's'}
 INK, INK2, GRID = '#0b0b0b', '#52514e', '#d8d8d4'
@@ -83,7 +83,7 @@ def save(fig, name, svg=False):
         fig.savefig(stem + '_editable.svg', facecolor='white')
 
 
-# ---- strip plots (Figs 7-9): design groups on x, two levels of one factor within each group
+# ---- strip plots (Figs 8-10): design groups on x, two levels of one factor within each group
 CDIRS = [0.0, 45.0, 90.0]
 CMARK = {0.0: 'o', 45.0: '^', 90.0: 's'}
 CLAB = {cd: f'{cd:.0f}° current direction' for cd in CDIRS}

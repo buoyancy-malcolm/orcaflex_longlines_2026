@@ -1,4 +1,4 @@
-"""Fig 12: cyclic tension range against swept volume for the four designs at 5 mbsl in 50 m of water.
+"""Fig 14: cyclic tension range against swept volume for the four designs at 5 mbsl in 50 m of water.
 Faint markers are runs; large markers are design medians with interquartile bars. Planar runs are left out."""
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
@@ -46,7 +46,7 @@ def main():
                         for d in ORDER], frameon=False, fontsize=7.5, ncol=4, loc='lower center',
                bbox_to_anchor=(0.5, 0.006), handletextpad=.4, columnspacing=2.0)
     fig.subplots_adjust(left=0.098, right=0.985, top=0.925, bottom=0.205)
-    save(fig, 'fig12_spaceVsCyclic')
+    save(fig, 'fig14_spaceVsCyclic')
 
     for d in ORDER:
         g = w[w.design == d]
