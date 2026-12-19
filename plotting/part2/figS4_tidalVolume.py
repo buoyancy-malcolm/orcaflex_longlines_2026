@@ -71,7 +71,8 @@ def main():
         ax.set_xticklabels([f'Waves going to {wd:.0f}°' for wd in WAVES], fontsize=8.5, color=INK)
         ax.tick_params(axis='x', pad=38, length=0, labelbottom=True)
         axisHeader(fig, ax, 'ABCD'[r], c)
-    fig.text(0.98, 0.004, '† swept volume not settled', fontsize=7, color=INK2, style='italic', ha='right', va='bottom')
+    if unsettled:
+        fig.text(0.98, 0.004, '† swept volume not settled', fontsize=7, color=INK2, style='italic', ha='right', va='bottom')
     save(fig, 'figS4_tidalVolume')
 
 
