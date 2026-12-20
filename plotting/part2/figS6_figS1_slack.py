@@ -1,4 +1,4 @@
-"""Fig 13: percentage of storm-set runs in which a terminal warp goes slack, by current and wave direction.
+"""Fig S6: percentage of storm-set runs in which a terminal warp goes slack, by current and wave direction.
 Fig S1: peak tension of the slack warp against its taut partner, for every run with a slack warp.
 Also prints how the occurrence changes with the slack threshold."""
 import numpy as np
@@ -40,7 +40,7 @@ def fig13(df):
     ax.grid(which='minor', color='white', lw=1.6)
     ax.tick_params(which='minor', length=0)
     fig.subplots_adjust(left=0.155, right=0.975, top=0.965, bottom=0.135)
-    save(fig, 'fig13_slackOccurrence')
+    save(fig, 'figS6_slackOccurrence')
     return occ
 
 

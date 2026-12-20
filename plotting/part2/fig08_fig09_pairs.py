@@ -1,5 +1,5 @@
 """Figs 8 and 9: peak warp tension (A) and cyclic tension range (B) of the four designs.
-Fig 9 pairs submergence (5 | 10 mbsl) at 50 m; Fig 10 pairs water depth (35 | 50 m) at 5 mbsl."""
+Fig 8 pairs submergence (5 | 10 mbsl) at 50 m; Fig 9 pairs water depth (35 | 50 m) at 5 mbsl."""
 import numpy as np
 import matplotlib.pyplot as plt
 from common import (load, storm, save, strip, designNames, directionLegend, panelLabel, ORDER, SUBS, WATER_DEPTHS,
@@ -8,9 +8,9 @@ from common import (load, storm, save, strip, designNames, directionLegend, pane
 PANELS = [('peak', 'peak warp tension', 'Max. warp tension (te-f)'),
           ('range', 'cyclic loading', 'Cyclic tension range (te-f)')]
 VARIANTS = [
-    dict(name='fig09_submergence', pair='submergence', levels=SUBS, lab={'5mbsl': '5 mbsl', '10mbsl': '10 mbsl'},
+    dict(name='fig08_submergence', pair='submergence', levels=SUBS, lab={'5mbsl': '5 mbsl', '10mbsl': '10 mbsl'},
          fix='waterDepth', val=50.0, head='submergence'),
-    dict(name='fig10_waterDepth', pair='waterDepth', levels=WATER_DEPTHS, lab={35.0: '35 m', 50.0: '50 m'},
+    dict(name='fig09_waterDepth', pair='waterDepth', levels=WATER_DEPTHS, lab={35.0: '35 m', 50.0: '50 m'},
          fix='submergence', val='5mbsl', head='depth'),
 ]
 

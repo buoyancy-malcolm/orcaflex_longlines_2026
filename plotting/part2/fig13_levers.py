@@ -1,4 +1,4 @@
-"""Fig 15 and the pair counts of Table 4: median % change in peak tension, swept volume and cyclic range
+"""Fig 13 and the pair counts in its caption (values in Table S2): median % change in peak tension, swept volume and cyclic range
 when one lever is changed. Each value is the median ratio over pairs of storm-set runs matched on every
 other factor. The backbone lever pairs Gen-Sbs with Gen-Dbs. Planar runs are left out of the volume
 comparison only."""
@@ -68,7 +68,7 @@ def main():
                handletextpad=.5, columnspacing=1.5)
     ax.set_title(TITLE, loc='left', fontsize=9, color=INK, pad=6)
     fig.subplots_adjust(left=0.245, right=0.965, top=0.925, bottom=0.185)
-    save(fig, 'fig15_levers')
+    save(fig, 'fig13_levers')
 
     print(f"{len(w)} runs\n  {'lever':32s} {'peak':>16s} {'volume':>16s} {'range':>16s}")
     for r in rows:

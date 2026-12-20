@@ -1,4 +1,4 @@
-"""Fig 7: achieved depth of the backbone in the storm set: at mid-span (A) and averaged along the backbone (B),
+"""Fig S7: achieved depth of the backbone in the storm set: at mid-span (A) and averaged along the backbone (B),
 at nominal submergences of 5 mbsl (1) and 10 mbsl (2). Filled markers 50 m water depth, open 35 m."""
 import os
 import numpy as np
@@ -57,7 +57,7 @@ def main():
     h += [Line2D([], [], marker='o', ls='', mfc=INK2, mec=INK2, ms=5, label='50 m water depth'),
           Line2D([], [], marker='o', ls='', mfc='white', mec=INK2, ms=5, label='35 m water depth')]
     fig.legend(handles=h, loc='lower center', ncol=5, fontsize=7.2, frameon=False, handletextpad=0.3, columnspacing=1.2)
-    save(fig, 'fig07_backboneDepth')
+    save(fig, 'figS7_backboneDepth')
 
 
 if __name__ == '__main__':

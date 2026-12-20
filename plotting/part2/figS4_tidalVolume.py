@@ -1,12 +1,12 @@
 """Fig S4: swept volume on the ebb and on the flood of a reversing tidal current for the four current axes,
-50 m water depth, 5 mbsl nominal submergence. Sources and mirror images as fig12_figS3_tidalCyclic.py
+50 m water depth, 5 mbsl nominal submergence. Sources and mirror images as fig11_figS3_tidalCyclic.py
 (volumes need no warp swap)."""
 import os
 import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.transforms import offset_copy
 from common import load, storm, save, RESULTS, ORDER, COLOUR, INK, INK2, GRID, MM
-from fig12_figS3_tidalCyclic import axisHeader, WAVES
+from fig11_figS3_tidalCyclic import axisHeader, WAVES
 
 AXES = (0.0, 45.0, 90.0, 135.0)
 BW, EG = 0.07, 0.012

@@ -1,5 +1,5 @@
-"""Fig 12 and Fig S3: cyclic tension range of each warp on the ebb and on the flood of a reversing tidal current,
-50 m water depth, 5 mbsl nominal submergence. Fig 12 shows the 0/180, 45/225 and 90/270 deg current axes;
+"""Fig 11 and Fig S3: cyclic tension range of each warp on the ebb and on the flood of a reversing tidal current,
+50 m water depth, 5 mbsl nominal submergence. Fig 11 shows the 0/180, 45/225 and 90/270 deg current axes;
 Fig S3 adds the 135/315 deg axis.
 
 Ebb runs are the storm-set runs (current going to 0, 45 or 90 deg) and the 135 deg runs of the reversed series;
@@ -97,5 +97,5 @@ def figure(axes, name, height_mm):
 
 
 if __name__ == '__main__':
-    figure((0.0, 45.0, 90.0), 'fig12_tidalCyclic', 235)
+    figure((0.0, 45.0, 90.0), 'fig11_tidalCyclic', 235)
     figure((0.0, 45.0, 90.0, 135.0), 'figS3_tidalCyclic', 255)
