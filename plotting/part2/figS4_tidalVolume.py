@@ -49,11 +49,11 @@ def main():
                     ax.bar(xb, v, BW, facecolor=COLOUR[d] if side < 0 else 'white', edgecolor=COLOUR[d], lw=1.0, zorder=3)
                     if (d, wd, cc) in unsettled:
                         ax.text(xb, v + 120, '†', ha='center', va='bottom', fontsize=8, color=INK)
-                    ax.text(xb, 0, lab, rotation=90, ha='center', va='top', fontsize=6.5, color=INK2,
+                    ax.text(xb, 0, lab, rotation=90, ha='center', va='top', fontsize=8, color=INK2,
                             transform=offset_copy(ax.get_xaxis_transform(), fig, y=-2, units='points'))
-                ax.text(x0, 0, d, ha='center', va='top', fontsize=7, color=INK2, transform=offset_copy(ax.get_xaxis_transform(), fig, y=-25, units='points'))
+                ax.text(x0, 0, d, ha='center', va='top', fontsize=8, color=INK2, transform=offset_copy(ax.get_xaxis_transform(), fig, y=-25, units='points'))
         if c == 0:
-            ax.text(0, 1500, 'Near-planar:\nunder 40 m³', ha='center', va='bottom', fontsize=7, color=INK2, style='italic')
+            ax.text(0, 1500, 'Near-planar:\nunder 40 m³', ha='center', va='bottom', fontsize=8, color=INK2, style='italic')
         for xs in (0.5, 1.5):
             ax.axvline(xs, color=GRID, lw=0.8, ls=(0, (4, 3)), zorder=1)
         ax.set_ylim(0, 10000)
@@ -72,7 +72,7 @@ def main():
         ax.tick_params(axis='x', pad=38, length=0, labelbottom=True)
         axisHeader(fig, ax, 'ABCD'[r], c)
     if unsettled:
-        fig.text(0.98, 0.004, '† swept volume not settled', fontsize=7, color=INK2, style='italic', ha='right', va='bottom')
+        fig.text(0.98, 0.004, '† swept volume not settled', fontsize=8, color=INK2, style='italic', ha='right', va='bottom')
     save(fig, 'figS4_tidalVolume')
 
 

@@ -47,7 +47,7 @@ def main():
             v, y = r[met], y0 + (mid - k) * h
             ax.barh(y, v, height=h * 0.86, color=col, edgecolor='none', alpha=.9, zorder=3)
             ax.annotate(f'{v:+.0f}%', (v, y), textcoords='offset points', xytext=(4 if v >= 0 else -4, 0),
-                        fontsize=6.8, color=INK, va='center', ha='left' if v >= 0 else 'right', zorder=6)
+                        fontsize=8, color=INK, va='center', ha='left' if v >= 0 else 'right', zorder=6)
         if i:
             ax.axhline(y0 + 0.5, color=GRID, lw=0.7, zorder=0)
     ax.axvline(0, color=INK2, lw=0.8, zorder=2)
@@ -61,10 +61,10 @@ def main():
     for s in ('top', 'right', 'left'):
         ax.spines[s].set_visible(False)
     ax.spines['bottom'].set_color(GRID)
-    ax.tick_params(colors=INK2, labelsize=7.5, length=2.5)
+    ax.tick_params(colors=INK2, labelsize=8, length=2.5)
     ax.tick_params(axis='y', length=0)
     fig.legend(handles=[Line2D([], [], color=c, lw=5, label=l) for _, l, c in METRICS], frameon=False,
-               fontsize=7.5, ncol=4, loc='lower center', bbox_to_anchor=(0.5, 0.005),
+               fontsize=8, ncol=4, loc='lower center', bbox_to_anchor=(0.5, 0.005),
                handletextpad=.5, columnspacing=1.5)
     ax.set_title(TITLE, loc='left', fontsize=9, color=INK, pad=6)
     fig.subplots_adjust(left=0.245, right=0.965, top=0.925, bottom=0.185)

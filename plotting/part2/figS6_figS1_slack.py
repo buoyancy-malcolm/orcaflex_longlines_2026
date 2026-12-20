@@ -27,12 +27,12 @@ def fig13(df):
         for j in range(3):
             ink = 'white' if occ[i, j] > 55 else INK
             ax.text(j, i - 0.10, f'{occ[i, j]:.0f}%', ha='center', va='center', fontsize=9, color=ink, fontweight='bold')
-            ax.text(j, i + 0.22, f'n = {cnt[i, j]}', ha='center', va='center', fontsize=6.5, color=ink, alpha=.85)
+            ax.text(j, i + 0.22, f'n = {cnt[i, j]}', ha='center', va='center', fontsize=8, color=ink, alpha=.85)
     ax.set_xticks(range(3), DIRLAB)
     ax.set_yticks(range(3), DIRLAB)
     ax.set_xlabel('Wave direction', fontsize=8.5, color=INK2)
     ax.set_ylabel('Current direction', fontsize=8.5, color=INK2)
-    ax.tick_params(colors=INK2, labelsize=7.5, length=0)
+    ax.tick_params(colors=INK2, labelsize=8, length=0)
     for s in ax.spines.values():
         s.set_visible(False)
     ax.set_xticks(np.arange(-.5, 3, 1), minor=True)
@@ -50,7 +50,7 @@ def figS1(df):
     hi = max(p.tautT.max(), p.slackT.max()) * 1.10
     fig, ax = plt.subplots(figsize=(100 * MM, 88 * MM))
     ax.plot([0, hi], [0, hi], color=INK2, lw=0.7, ls='--', alpha=.6, zorder=1)
-    ax.text(hi * 0.97, hi * 0.93, 'equal load', fontsize=6.6, color=INK2, ha='right', va='top', alpha=.85,
+    ax.text(hi * 0.97, hi * 0.93, 'equal load', fontsize=8, color=INK2, ha='right', va='top', alpha=.85,
             rotation=45, rotation_mode='anchor')
     for d in ORDER:
         g = p[p.design == d]
@@ -65,9 +65,9 @@ def figS1(df):
         ax.spines[s].set_visible(False)
     for s in ('left', 'bottom'):
         ax.spines[s].set_color(GRID)
-    ax.tick_params(colors=INK2, labelsize=7.5, length=2.5)
+    ax.tick_params(colors=INK2, labelsize=8, length=2.5)
     h, l = ax.get_legend_handles_labels()
-    fig.legend(h, l, frameon=False, fontsize=7.2, ncol=4, loc='lower center', bbox_to_anchor=(0.5, 0.005),
+    fig.legend(h, l, frameon=False, fontsize=8, ncol=4, loc='lower center', bbox_to_anchor=(0.5, 0.005),
                handletextpad=.4, columnspacing=2.0)
     fig.subplots_adjust(left=0.135, right=0.975, top=0.965, bottom=0.225)
     save(fig, 'figS1_slackTautPeaks')

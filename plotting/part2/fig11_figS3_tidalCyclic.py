@@ -55,7 +55,7 @@ def axisHeader(fig, ax, letter, c):
 def figure(axes, name, height_mm):
     rg, unsettled = ranges()
     fig, axs = plt.subplots(len(axes), 1, figsize=(170 * MM, height_mm * MM), sharex=True, sharey=True)
-    fig.subplots_adjust(left=0.1, right=0.98, top=1 - 12 / height_mm, bottom=30 / height_mm, hspace=0.75)
+    fig.subplots_adjust(left=0.1, right=0.98, top=1 - 12 / height_mm, bottom=30 / height_mm, hspace=0.62)
     for r, (ax, c) in enumerate(zip(axs, axes)):
         for g, wd in enumerate(WAVES):
             for i, d in enumerate(ORDER):
@@ -68,14 +68,14 @@ def figure(axes, name, height_mm):
                     if (d, wd, cc) in unsettled and k == int(np.argmax(rg[d, wd, cc])):
                         ax.text(xb, v + 0.05, '†', ha='center', va='bottom', fontsize=8, color=INK)
                 for side, lab in ((-1, 'Ebb'), (1, 'Flood')):
-                    ax.text(x0 + side * (BW + GAP + EG / 2), 0, lab, rotation=90, ha='center', va='top', fontsize=6.5,
+                    ax.text(x0 + side * (BW + GAP + EG / 2), 0, lab, rotation=90, ha='center', va='top', fontsize=8,
                             color=INK2, transform=offset_copy(ax.get_xaxis_transform(), fig, y=-2, units='points'))
-                ax.text(x0, 0, d, ha='center', va='top', fontsize=7, color=INK2, transform=offset_copy(ax.get_xaxis_transform(), fig, y=-25, units='points'))
+                ax.text(x0, 0, d, ha='center', va='top', fontsize=8, color=INK2, transform=offset_copy(ax.get_xaxis_transform(), fig, y=-25, units='points'))
         for xs in (0.5, 1.5):
             ax.axvline(xs, color=GRID, lw=0.8, ls=(0, (4, 3)), zorder=1)
         ax.legend(handles=[Patch(facecolor=INK2, edgecolor=INK2, lw=1.0, label='Warp 1'),
                            Patch(facecolor='white', edgecolor=INK2, lw=1.0, label='Warp 2')],
-                  loc='upper right', bbox_to_anchor=(1.0, 1.04), ncol=2, fontsize=7.5, frameon=False,
+                  loc='upper right', bbox_to_anchor=(1.0, 1.04), ncol=2, fontsize=8, frameon=False,
                   handlelength=1.4, handletextpad=0.4, columnspacing=1.2)
         ax.set_ylim(0, 3.6)
         ax.set_yticks([0, 1, 2, 3])
@@ -92,10 +92,10 @@ def figure(axes, name, height_mm):
         ax.tick_params(axis='x', pad=38, length=0, labelbottom=True)
         axisHeader(fig, ax, 'ABCD'[r], c)
     if any(k[2] in [a + 180 for a in axes] for k in unsettled):
-        fig.text(0.98, 0.004, '† flood run not settled', fontsize=7, color=INK2, style='italic', ha='right', va='bottom')
+        fig.text(0.98, 0.004, '† flood run not settled', fontsize=8, color=INK2, style='italic', ha='right', va='bottom')
     save(fig, name)
 
 
 if __name__ == '__main__':
-    figure((0.0, 45.0, 90.0), 'fig11_tidalCyclic', 235)
+    figure((0.0, 45.0, 90.0), 'fig11_tidalCyclic', 205)
     figure((0.0, 45.0, 90.0, 135.0), 'figS3_tidalCyclic', 255)

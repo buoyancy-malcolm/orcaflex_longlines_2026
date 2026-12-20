@@ -18,7 +18,7 @@ def main():
 
     fig, ax = plt.subplots(figsize=(170 * MM, 110 * MM))
     for (col, row), lab in QUAD.items():
-        ax.text(0.008 if col == 0 else 0.992, 0.972 if row else 0.028, lab, transform=ax.transAxes, fontsize=6.6,
+        ax.text(0.008 if col == 0 else 0.992, 0.972 if row else 0.028, lab, transform=ax.transAxes, fontsize=8,
                 color=INK2, ha='left' if col == 0 else 'right', va='top' if row else 'bottom', alpha=.8)
     for d in ORDER:
         g, c = w[w.design == d], COLOUR[d]
@@ -41,9 +41,9 @@ def main():
         ax.spines[s].set_visible(False)
     for s in ('left', 'bottom'):
         ax.spines[s].set_color(GRID)
-    ax.tick_params(colors=INK2, labelsize=7.5, length=2.5)
+    ax.tick_params(colors=INK2, labelsize=8, length=2.5)
     fig.legend(handles=[Line2D([], [], ls='none', marker=MARK[d], mfc=COLOUR[d], mec=COLOUR[d], ms=6, label=d)
-                        for d in ORDER], frameon=False, fontsize=7.5, ncol=4, loc='lower center',
+                        for d in ORDER], frameon=False, fontsize=8, ncol=4, loc='lower center',
                bbox_to_anchor=(0.5, 0.006), handletextpad=.4, columnspacing=2.0)
     fig.subplots_adjust(left=0.098, right=0.985, top=0.925, bottom=0.205)
     save(fig, 'fig12_spaceVsCyclic')

@@ -16,7 +16,7 @@ def main():
     for r, sub in enumerate(('5mbsl', '10mbsl')):
         ax, nom = axs[r], float(sub[:-4])
         ax.axhline(-nom, color=INK2, lw=0.8, ls=(0, (4, 3)), zorder=1)
-        ax.text(-0.45, -nom + 0.3, 'nominal', fontsize=6.5, color=INK2, ha='left', va='bottom')
+        ax.text(-0.45, -nom + 0.3, 'nominal', fontsize=8, color=INK2, ha='left', va='bottom')
         for i, d in enumerate(ORDER):
             g = df[(df.design == d) & (df.submergence == sub)]
             for k, cd in enumerate(CDIRS):
@@ -35,7 +35,7 @@ def main():
             ax.spines[s].set_visible(False)
         for s in ('left', 'bottom'):
             ax.spines[s].set_color(INK2)
-        ax.tick_params(colors=INK2, labelsize=7.5)
+        ax.tick_params(colors=INK2, labelsize=8)
         ax.set_ylabel('Mean depth along backbone (m)', fontsize=8, color=INK2)
         ax.set_title(f'{"AB"[r]}   Mean backbone depth vs nominal submergence depth of {nom:.0f} mbsl',
                      fontsize=8.5, color=INK, loc='left')
@@ -43,7 +43,7 @@ def main():
     h += [Line2D([], [], marker='o', ls='', mfc=INK2, mec=INK2, ms=5, label='50 m water depth'),
           Line2D([], [], marker='o', ls='', mfc='white', mec=INK2, ms=5, label='35 m water depth')]
     h = [h[0], h[3], h[1], h[4], h[2]]  # rows: current directions, then water depths
-    fig.legend(handles=h, loc='lower center', ncol=3, fontsize=7.2, frameon=False, handletextpad=0.3, columnspacing=1.2)
+    fig.legend(handles=h, loc='lower center', ncol=3, fontsize=8, frameon=False, handletextpad=0.3, columnspacing=1.2)
     save(fig, 'fig06_meanDepth')
 
 

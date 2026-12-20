@@ -35,7 +35,7 @@ MM = 1 / 25.4
 plt.rcParams.update({
     'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Helvetica', 'DejaVu Sans'],
     'font.size': 8, 'axes.labelsize': 8.5, 'axes.titlesize': 9,
-    'xtick.labelsize': 7.5, 'ytick.labelsize': 7.5, 'legend.fontsize': 7.5,
+    'xtick.labelsize': 8, 'ytick.labelsize': 8, 'legend.fontsize': 8,
     'axes.linewidth': 0.6, 'xtick.major.width': 0.6, 'ytick.major.width': 0.6,
     'pdf.fonttype': 42, 'ps.fonttype': 42, 'svg.fonttype': 'none',
 })
@@ -77,10 +77,11 @@ def panelLabel(fig, ax, letter, dy=0.012):
 def save(fig, name, svg=False):
     os.makedirs(OUT, exist_ok=True)
     stem = os.path.join(OUT, name)
-    fig.savefig(stem + '.png', dpi=600, facecolor='white')
-    fig.savefig(stem + '.pdf', facecolor='white')
+    kw = dict(facecolor='white', bbox_inches='tight', pad_inches=0.04)   # crop to the content
+    fig.savefig(stem + '.png', dpi=600, **kw)
+    fig.savefig(stem + '.pdf', **kw)
     if svg:
-        fig.savefig(stem + '_editable.svg', facecolor='white')
+        fig.savefig(stem + '_editable.svg', **kw)
 
 
 # ---- strip plots (Figs 8-10): design groups on x, two levels of one factor within each group
@@ -115,8 +116,8 @@ def strip(ax, w, col, pair_col, levels, lab, rng):
         ax.axvline(i + .5, color=GRID, lw=0.7, zorder=0)
     ax.set_xlim(-0.72, len(ORDER) - 0.28)
     ax.set_xticks(list(pos.values()))
-    ax.set_xticklabels([lab[lv] for _, lv in pos], fontsize=7.5)
-    ax.tick_params(labelbottom=True, colors=INK2, labelsize=7.5, length=2.5)
+    ax.set_xticklabels([lab[lv] for _, lv in pos], fontsize=8)
+    ax.tick_params(labelbottom=True, colors=INK2, labelsize=8, length=2.5)
     for s in ('top', 'right'):
         ax.spines[s].set_visible(False)
     for s in ('left', 'bottom'):
@@ -134,5 +135,5 @@ def designNames(ax, levels, y):
 def directionLegend(fig):
     h = [Line2D([], [], ls='none', marker=CMARK[cd], mfc=INK2, mec='none', ms=8, label=CLAB[cd]) for cd in CDIRS]
     h += [Line2D([], [], color=INK, lw=1.7, path_effects=HALO, label='Median of all current/wave pairs')]
-    fig.legend(handles=h, frameon=False, fontsize=7.2, ncol=4, loc='lower center', bbox_to_anchor=(0.5, 0.005),
+    fig.legend(handles=h, frameon=False, fontsize=8, ncol=4, loc='lower center', bbox_to_anchor=(0.5, 0.005),
                handletextpad=.4, columnspacing=1.6, labelspacing=.35)

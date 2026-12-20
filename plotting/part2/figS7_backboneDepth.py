@@ -31,7 +31,7 @@ def main():
         for c, sub in enumerate(('5mbsl', '10mbsl')):
             ax, nom = axs[r, c], float(sub[:-4])
             ax.axhline(-nom, color=INK2, lw=0.8, ls=(0, (4, 3)), zorder=1)
-            ax.text(2.5, -nom + 0.3, 'nominal', fontsize=6.5, color=INK2, ha='center', va='bottom')
+            ax.text(1.5, -nom + 0.3, 'nominal', fontsize=8, color=INK2, ha='center', va='bottom')
             for i, d in enumerate(ORDER):
                 g = df[(df.design == d) & (df.submergence == sub)]
                 for k, cd in enumerate(CDIRS):
@@ -49,14 +49,14 @@ def main():
                 ax.spines[s].set_visible(False)
             for s in ('left', 'bottom'):
                 ax.spines[s].set_color(INK2)
-            ax.tick_params(colors=INK2, labelsize=7.5)
+            ax.tick_params(colors=INK2, labelsize=8)
             if c == 0:
                 ax.set_ylabel(lab, fontsize=8, color=INK2)
             ax.set_title(f'{"AB"[r]}{c + 1}   Nominal submergence {nom:.0f} mbsl', fontsize=8.5, color=INK, loc='left')
     h = [Line2D([], [], marker=CMARK[cd], ls='', mfc=INK2, mec=INK2, ms=5, label=CLAB[cd]) for cd in CDIRS]
     h += [Line2D([], [], marker='o', ls='', mfc=INK2, mec=INK2, ms=5, label='50 m water depth'),
           Line2D([], [], marker='o', ls='', mfc='white', mec=INK2, ms=5, label='35 m water depth')]
-    fig.legend(handles=h, loc='lower center', ncol=5, fontsize=7.2, frameon=False, handletextpad=0.3, columnspacing=1.2)
+    fig.legend(handles=h, loc='lower center', ncol=5, fontsize=8, frameon=False, handletextpad=0.3, columnspacing=1.2)
     save(fig, 'figS7_backboneDepth')
 
 
