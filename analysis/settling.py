@@ -8,7 +8,7 @@ import numpy as np
 from multiprocessing import Pool
 
 import OrcFxAPI as orca
-from common import DESIGNS, NUM_PROCESSES, loadSim, getWarps, saveResults
+from common import analysisEnd, DESIGNS, NUM_PROCESSES, loadSim, getWarps, saveResults
 from tension import windowLength, jobs
 
 MEAN_TOL = 1.0   # %
@@ -18,7 +18,7 @@ MAX_TOL = 2.0    # %
 def processSimulation(job):
     runId, simFile, wavePeriod, _ = job
     model = loadSim(simFile)
-    end = model.simulationTimeStatus.CurrentTime
+    end = min(model.simulationTimeStatus.CurrentTime, analysisEnd(runId, 1))
     length = windowLength(wavePeriod)
     mean, peak = [], []
     for start in (end - 2 * length, end - length):

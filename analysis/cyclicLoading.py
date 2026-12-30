@@ -1,7 +1,7 @@
 """Cyclic warp loading (Part 2).
 
 Effective tension at End B of each warp over the final 100 s trimmed to whole wave periods (the
-tension window, 96 s for the 12 s wave), at the full log interval. Rainflow cycle counting (ASTM E1049-85), a relative damage rate
+tension window, 96 s for the 12 s wave) ending at part2End in the run matrix, at the full log interval. Rainflow cycle counting (ASTM E1049-85), a relative damage rate
 sum(n * (range / MBL)^m) / duration for m = 3, 5 and 13.46, the cyclic tension range at m = 13.46
 (the constant range that, once per wave, gives the same damage sum), and slack (tension below 100 kgf) and slack-to-taut events.
 The governing warp is the one with the larger damage at m = 13.46.
@@ -11,7 +11,7 @@ import numpy as np
 from multiprocessing import Pool
 
 import OrcFxAPI as orca
-from common import DESIGNS, NUM_PROCESSES, simFiles, loadSim, getWarps, saveResults
+from common import analysisPeriod, DESIGNS, NUM_PROCESSES, simFiles, loadSim, getWarps, saveResults
 from tension import windowLength, wavePeriodOf
 
 # ====== CONFIGURATION ======
@@ -105,10 +105,11 @@ def cyclicMetrics(ts, duration, dt, w, period):
 def processSimulation(sim_file):
     result = {'runId': os.path.basename(sim_file)[:-4]}
     model = loadSim(sim_file)
-    times = np.asarray(model.SampleTimes(orca.pnWholeSimulation))
+    simPeriod = analysisPeriod(model, result['runId'], 2)
+    times = np.asarray(model.SampleTimes(simPeriod))
     warp1, warp2 = getWarps(model)
-    ts1 = np.asarray(warp1.TimeHistory('Effective Tension', orca.pnWholeSimulation, orca.oeEndB))
-    ts2 = np.asarray(warp2.TimeHistory('Effective Tension', orca.pnWholeSimulation, orca.oeEndB))
+    ts1 = np.asarray(warp1.TimeHistory('Effective Tension', simPeriod, orca.oeEndB))
+    ts2 = np.asarray(warp2.TimeHistory('Effective Tension', simPeriod, orca.oeEndB))
 
     idx = np.flatnonzero(times >= times[-1] - windowLength(wavePeriodOf(model)) - 1e-6)
     duration = float(times[idx][-1] - times[idx][0])

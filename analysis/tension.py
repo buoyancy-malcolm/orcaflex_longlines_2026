@@ -1,7 +1,7 @@
 """Peak and mean warp tension (Part 1).
 
 Effective tension at End B (anchor end) of each warp, over the final 100 s of the run trimmed to a whole
-number of wave periods (eight periods of the 12 s wave). For each sensitivity variant the base run
+number of wave periods (eight periods of the 12 s wave), ending at part1End in the run matrix. For each sensitivity variant the base run
 (derivedFrom) is evaluated over the same window, ending at the variant's end time.
 Writes results/tension_<design>.csv and results/sensitivity/tension_<design>.csv."""
 import os
@@ -9,7 +9,7 @@ import numpy as np
 from multiprocessing import Pool
 
 import OrcFxAPI as orca
-from common import DESIGNS, NUM_PROCESSES, simFiles, loadSim, getWarps, saveResults, runMatrix
+from common import analysisEnd, DESIGNS, NUM_PROCESSES, simFiles, loadSim, getWarps, saveResults, runMatrix
 
 WINDOW = 100.0   # s
 
@@ -38,7 +38,7 @@ def tensions(model, end, wavePeriod):
 def processSimulation(job):
     runId, simFile, wavePeriod, baseFile = job
     model = loadSim(simFile)
-    end = model.simulationTimeStatus.CurrentTime
+    end = min(model.simulationTimeStatus.CurrentTime, analysisEnd(runId, 1))
     result = {'runId': runId, **tensions(model, end, wavePeriod), 'endTime': end}
     if baseFile:
         base = tensions(loadSim(baseFile), end, wavePeriod)
@@ -49,7 +49,9 @@ def processSimulation(job):
 
 
 def jobs(design, files=None):
+    """Part 1 runs (those with a part1End in the run matrix) and the sim of the run each was derived from."""
     rm = runMatrix(design).set_index('runId')
+    rm = rm[rm.part1End.notna()]
     files = files or {os.path.basename(f)[:-4]: f for f in simFiles(design)}
     return [(r, f, rm.wavePeriod[r] if rm.waveHeight[r] > 0 else 0.0, files.get(rm.derivedFrom[r]))
             for r, f in sorted(files.items()) if r in rm.index]

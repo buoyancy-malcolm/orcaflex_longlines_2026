@@ -2,7 +2,9 @@
 % wave directions. Merges the former Figures 5 and 6 into one 2x2 figure.
 % Gen-Sbs, 7 m / 12 s waves, no current.
 clear; close all;
-dataDir = 'D:\orca2026_genericLongline_data\surface_data_rerunSingle2';
+% Point clouds and alpha shapes (alpha = 0.1, 0-300 s after build-up) of runs gensbs_025, _026 and _027,
+% kept in data/fig05_sweptVolume under the runs' original batch names (see the README there).
+dataDir = fullfile(fileparts(mfilename('fullpath')), '..', '..', 'data', 'fig05_sweptVolume');
 outDir  = fullfile(fileparts(mfilename('fullpath')), 'output');
 runs = {'singleReRun_73_surface_0.0cms0.0deg_7.0m12.0s_0.0deg', ...
         'singleReRun_74_surface_0.0cms0.0deg_7.0m12.0s_45.0deg', ...

@@ -1,7 +1,7 @@
 """Run the models in models/<design>/runs and save the simulations to SIM_DIR/<design>/<runId>.sim.
 
 Usage: python runSimulations.py [design ...] [runId ...]   (no arguments runs everything)
-Each simulation is 250-300 MB; the full set is about 120 GB."""
+Simulations average about 310 MB; the full set of 472 is about 150 GB."""
 import os
 import sys
 import glob

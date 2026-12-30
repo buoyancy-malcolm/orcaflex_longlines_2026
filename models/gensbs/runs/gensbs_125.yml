@@ -1,6 +1,8 @@
 %YAML 1.1
 ---
 BaseFile: ../base_5mbsl_10mbsl.yml
+General:
+  StageDuration: [120, 300, 300]
 Environment:
   WaterDepth: 50
   WaveTrains:

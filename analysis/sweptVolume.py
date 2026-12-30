@@ -1,7 +1,8 @@
 """Swept volume of the backbone (Part 2).
 
 Backbone positions at 100 points along its length, every 0.25 s over the final 100 s trimmed to
-whole wave periods (the tension window, 96 s for the 12 s wave), form a point cloud. The swept volume is the volume of its alpha shape (alpha = 0.1),
+whole wave periods (the tension window, 96 s for the 12 s wave) ending at part2End in the run matrix,
+form a point cloud. The swept volume is the volume of its alpha shape (alpha = 0.1),
 summed over the Delaunay tetrahedra with circumradius below 1/alpha.
 A run whose backbone does not move (no waves) or moves in one plane has zero swept volume.
 Writes results/sweptVolume_<design>.csv."""
@@ -11,7 +12,7 @@ from multiprocessing import Pool
 from scipy.spatial import Delaunay
 
 import OrcFxAPI as orca
-from common import DESIGNS, NUM_PROCESSES, simFiles, loadSim, saveResults
+from common import analysisPeriod, DESIGNS, NUM_PROCESSES, simFiles, loadSim, saveResults
 from tension import windowLength, wavePeriodOf
 
 # ====== CONFIGURATION ======
@@ -29,12 +30,12 @@ def analysisSamples(times, length):
     return idx[times[idx] >= times[-1] - length - 1e-6]
 
 
-def backbonePoints(backbone, bxx, idx):
+def backbonePoints(backbone, bxx, idx, simPeriod):
     """(n_times, n_points, 3) backbone positions."""
     points = np.empty((len(idx), len(bxx), 3))
     for j, bx in enumerate(bxx):
         for k, c in enumerate(('X', 'Y', 'Z')):
-            points[:, j, k] = np.asarray(backbone.TimeHistory(c, orca.pnWholeSimulation, orca.oeArcLength(bx)))[idx]
+            points[:, j, k] = np.asarray(backbone.TimeHistory(c, simPeriod, orca.oeArcLength(bx)))[idx]
     return points
 
 
@@ -68,11 +69,12 @@ def alphaVolume(points, alpha):
 def processSimulation(sim_file):
     result = {'runId': os.path.basename(sim_file)[:-4]}
     model = loadSim(sim_file)
-    times = np.asarray(model.SampleTimes(orca.pnWholeSimulation))
+    simPeriod = analysisPeriod(model, result['runId'], 2)
+    times = np.asarray(model.SampleTimes(simPeriod))
     idx = analysisSamples(times, windowLength(wavePeriodOf(model)))
     backbone = model['NBB1']
     length = np.sum(backbone.Length)
-    tracks = backbonePoints(backbone, np.arange(0, length + BXX_SPACING, BXX_SPACING), idx)
+    tracks = backbonePoints(backbone, np.arange(0, length + BXX_SPACING, BXX_SPACING), idx, simPeriod)
     result['meanBackboneDepth'] = float(tracks[:, :, 2].mean())
 
     motion = float(np.ptp(tracks, axis=0).max())

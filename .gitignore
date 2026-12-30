@@ -2,5 +2,7 @@ _buildNotes/
 *.sim
 *.dat
 *.mat
+!data/fig05_sweptVolume/*.mat
 __pycache__/
 output/
+.venv/

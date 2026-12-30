@@ -1,16 +1,17 @@
 """Sensitivity of swept volume and equivalent tension range to the analysis settings (Part 2).
 
-Storm runs at 50 m (7 m / 12 s, 0.5 m/s, 5 and 10 mbsl). Swept volume is recomputed with other
+Storm runs at 50 m (7 m / 12 s, 0.5 m/s; 5 and 10 mbsl, and at the surface for the Gen designs). Swept volume is recomputed with other
 alpha values, numbers of backbone points and sampling intervals; the equivalent range with other
 analysis windows. Writes results/sensitivity/analysisSettings.csv (one row per run and variant)
-and prints the change in each design median from the base settings."""
+and prints the change in each design median from the base settings (all storm runs at 50 m). Table S3
+is made from the CSV by plotting/part2/tableS3_analysisSettings.py (5 and 10 mbsl, runs sweeping 25 m^3 or more)."""
 import os
 import numpy as np
 import pandas as pd
 from multiprocessing import Pool
 
 import OrcFxAPI as orca
-from common import REPO, DESIGNS, NUM_PROCESSES, SIM_DIR, runMatrix, loadSim, getWarps
+from common import analysisPeriod, REPO, DESIGNS, NUM_PROCESSES, SIM_DIR, runMatrix, loadSim, getWarps
 from sweptVolume import ALPHA, STATIC_MOTION_TOL, PLANARITY_TOL, backbonePoints, principalExtents, alphaVolume
 from cyclicLoading import M_REFERENCE, rainflow
 
@@ -58,7 +59,8 @@ def eqRange(ts, nWaves):
 def processRun(job):
     design, runId = job
     model = loadSim(os.path.join(SIM_DIR, design, f'{runId}.sim'))
-    times = np.asarray(model.SampleTimes(orca.pnWholeSimulation))
+    simPeriod = analysisPeriod(model, runId, 2)
+    times = np.asarray(model.SampleTimes(simPeriod))
     dt = times[1] - times[0]
     period = model.environment.WavePeriod
     rows = []
@@ -69,11 +71,11 @@ def processRun(job):
         idx = np.flatnonzero(times >= times[-1] - periods * period - 1e-6)
         idx = idx[::-1][::max(1, int(round(interval / dt)))][::-1]
         spacing = 268.45 / (n - 1)
-        tracks = backbonePoints(backbone, np.arange(0, length + spacing, spacing), idx)
+        tracks = backbonePoints(backbone, np.arange(0, length + spacing, spacing), idx, simPeriod)
         rows.append(dict(runId=runId, design=design, metric='sweptVolume', variant=label,
                          value=volume(tracks, alpha)))
 
-    ts = [np.asarray(w.TimeHistory('Effective Tension', orca.pnWholeSimulation, orca.oeEndB))
+    ts = [np.asarray(w.TimeHistory('Effective Tension', simPeriod, orca.oeEndB))
           for w in getWarps(model)]
     for label, periods in RANGE_VARIANTS:
         idx = np.flatnonzero(times >= times[-1] - periods * period - 1e-6)

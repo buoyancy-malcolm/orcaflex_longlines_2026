@@ -1,11 +1,12 @@
 import os
 import glob
+from functools import lru_cache
 import pandas as pd
 import OrcFxAPI as orca
 
 # ====== CONFIGURATION ======
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SIM_DIR = r"D:/orcaflex_longlines_2026_sims"   # <design>/<runId>.sim, written by runSimulations.py
+SIM_DIR = os.environ.get("LONGLINE_SIM_DIR", r"D:/orcaflex_longlines_2026_sims")   # <design>/<runId>.sim
 DESIGNS = ['gensbs', 'gendbs', 'offsbs', 'offdbs']
 NUM_PROCESSES = 8
 # ===========================
@@ -16,6 +17,27 @@ PARAMS = ['waterDepth', 'submergence', 'currentSpeed', 'currentDirection', 'wave
 
 def runMatrix(design):
     return pd.read_csv(os.path.join(REPO, 'runMatrix', f'runMatrix_{design}.csv'))
+
+
+@lru_cache(maxsize=None)
+def allRuns():
+    """All run matrices in one table, indexed by runId."""
+    return pd.concat([runMatrix(d) for d in DESIGNS]).set_index('runId')
+
+
+def analysisEnd(runId, part):
+    """End of the analysis window (s) used in Part 1 or Part 2, from the run matrix (part1End / part2End).
+    Some runs were extended after Part 1 was analysed; Part 1 used the earlier end."""
+    return float(allRuns().at[runId, f'part{part}End'])
+
+
+def analysisPeriod(model, runId, part):
+    """Simulation period from the start of the build-up to the paper's analysis end (never beyond the simulated
+    time). It starts where the whole-simulation log starts, so the sample spacing taken from its first two samples
+    is the one used in the papers (in runs logged at 0.1 s it rounds to every third sample in the 0.25 s
+    subsampling of sweptVolume.py)."""
+    status = model.simulationTimeStatus
+    return orca.SpecifiedPeriod(status.StartTime, min(status.CurrentTime, analysisEnd(runId, part)))
 
 
 def simFiles(design):
